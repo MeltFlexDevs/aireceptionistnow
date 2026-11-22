@@ -179,6 +179,12 @@ import GoogleVoiceForBusiness, {
 import GoogleVoiceAlternatives, {
   meta as googleVoiceAlternativesMeta,
 } from "./google-voice-alternatives";
+import IkeaRoomPlanner, {
+  meta as ikeaRoomPlannerMeta,
+} from "./ikea-room-planner";
+import BestWoodworkingDesignSoftware, {
+  meta as bestWoodworkingDesignSoftwareMeta,
+} from "./best-woodworking-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -297,6 +303,8 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-ai-answering-service-for-veterinary-clinics": "matus",
   "google-voice-for-business": "brano",
   "google-voice-alternatives": "matus",
+  "ikea-room-planner": "matus",
+  "best-woodworking-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -415,6 +423,11 @@ export const allPosts: Post[] = [
   },
   { ...googleVoiceForBusinessMeta, Body: GoogleVoiceForBusiness },
   { ...googleVoiceAlternativesMeta, Body: GoogleVoiceAlternatives },
+  { ...ikeaRoomPlannerMeta, Body: IkeaRoomPlanner },
+  {
+    ...bestWoodworkingDesignSoftwareMeta,
+    Body: BestWoodworkingDesignSoftware,
+  },
 ]
   .map((p) => ({
     ...p,
