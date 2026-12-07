@@ -8,7 +8,7 @@ import { siteUrl } from "@/lib/site";
 // crawler would have to be handed the URL to reach it at all - but the pages
 // also carry `robots: noindex` in app/r/layout.tsx, because a customer who
 // forwards their own receipt into a public thread should not thereby publish it.
-const disallow = ["/dashboard", "/api", "/auth", "/onboarding", "/r"];
+const disallow = ["/dashboard", "/api", "/auth", "/onboarding", "/r", "/go/"];
 
 // Answer engines are a real referral surface for "ai receptionist" queries, and
 // a wildcard Allow does not always read as consent to the crawlers' operators -

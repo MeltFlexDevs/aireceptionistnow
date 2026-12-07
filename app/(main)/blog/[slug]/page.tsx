@@ -241,7 +241,7 @@ export default async function BlogPostPage({
                     <a
                       href={post.heroCreditUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel={/(meltflexai|techdrawai|aibimtool)\.com/i.test(post.heroCreditUrl) ? "noopener noreferrer nofollow" : "noopener noreferrer"}
                       className="underline decoration-[#ddd] underline-offset-2 hover:text-[#1D1D1D]"
                     >
                       {post.heroCredit}
