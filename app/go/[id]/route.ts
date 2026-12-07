@@ -13,7 +13,17 @@ const TOOLS = [
   "floorplan-to-3d", "ai-interior-style-transfer", "add-people-to-photos", "photo-to-render",
   "ai-3d-furniture-generator", "video-walkthrough", "find-furniture-from-photo", "wall-art-visualizer",
 ];
+const TD = "https://techdrawai.com";
+// TechDraw AI tool pages: link as /go/td-<slug>
+const TD_TOOLS = [
+  "text-to-cad", "text-to-stl", "text-to-technical-drawing", "image-to-dxf", "drawing-to-cad-model", "ai-cad-model-generator",
+  "ai-technical-drawing-generator", "ai-technical-drawing-3d-printing", "ai-technical-drawing-clothes", "ai-technical-drawing-furniture",
+  "ai-technical-drawing-machine-parts", "ai-technical-drawing-sheet-metal", "ai-technical-drawing-woodworking", "orthographic-drawing",
+  "dxf-to-stl", "stl-to-dxf", "svg-to-dxf", "dwg-to-dxf", "dxf-viewer", "dwg-viewer", "stl-repair", "laser-cutting-cost-calculator",
+];
 const TARGETS: Record<string, string> = {
+  "td-start": `${TD}/?${UTM}`,
+  ...Object.fromEntries(TD_TOOLS.map((t) => [`td-${t}`, `${TD}/${t}?${UTM}`])),
   start: `${MF}/?${UTM}`,
   ...Object.fromEntries(TOOLS.map((t) => [t, `${MF}/${t}?${UTM}`])),
 };
