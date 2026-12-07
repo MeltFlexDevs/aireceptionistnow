@@ -11,7 +11,7 @@ const TOOLS = [
   "ai-furniture-changer", "garden-design", "exterior-design", "floor-restyle", "paint-color-finder",
   "virtual-staging-ai", "restaurant-interior-design", "coffee-shop-interior-design", "ai-floor-plan-creator",
   "floorplan-to-3d", "ai-interior-style-transfer", "add-people-to-photos", "photo-to-render",
-  "ai-3d-furniture-generator", "video-walkthrough", "find-furniture-from-photo", "wall-art-visualizer",
+  "ai-3d-furniture-generator", "video-walkthrough", "find-furniture-from-photo", "wall-art-visualizer", "subscription",
 ];
 const TD = "https://techdrawai.com";
 // TechDraw AI tool pages: link as /go/td-<slug>
