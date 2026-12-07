@@ -185,6 +185,9 @@ import IkeaRoomPlanner, {
 import BestWoodworkingDesignSoftware, {
   meta as bestWoodworkingDesignSoftwareMeta,
 } from "./best-woodworking-design-software";
+import BestFenceDesignSoftware, {
+  meta as bestFenceDesignSoftwareMeta,
+} from "./best-fence-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -305,6 +308,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "google-voice-alternatives": "matus",
   "ikea-room-planner": "matus",
   "best-woodworking-design-software": "matus",
+  "best-fence-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -428,6 +432,7 @@ export const allPosts: Post[] = [
     ...bestWoodworkingDesignSoftwareMeta,
     Body: BestWoodworkingDesignSoftware,
   },
+  { ...bestFenceDesignSoftwareMeta, Body: BestFenceDesignSoftware },
 ]
   .map((p) => ({
     ...p,
