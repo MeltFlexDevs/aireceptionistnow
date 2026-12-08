@@ -200,6 +200,7 @@ import BestStairDesignSoftware, {
 import BestStlRepairSoftware, {
   meta as bestStlRepairSoftwareMeta,
 } from "./best-stl-repair-software";
+import BestDwgViewer, { meta as bestDwgViewerMeta } from "./best-dwg-viewer";
 
 export type PostMeta = {
   slug: string;
@@ -325,6 +326,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-stair-design-software": "matus",
   "best-lighting-design-software": "matus",
   "best-stl-repair-software": "matus",
+  "best-dwg-viewer": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -453,6 +455,7 @@ export const allPosts: Post[] = [
   { ...bestStairDesignSoftwareMeta, Body: BestStairDesignSoftware },
   { ...bestLightingDesignSoftwareMeta, Body: BestLightingDesignSoftware },
   { ...bestStlRepairSoftwareMeta, Body: BestStlRepairSoftware },
+  { ...bestDwgViewerMeta, Body: BestDwgViewer },
 ]
   .map((p) => ({
     ...p,
