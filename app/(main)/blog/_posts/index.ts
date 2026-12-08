@@ -191,6 +191,9 @@ import BestFenceDesignSoftware, {
 import BestWindowAndDoorVisualizer, {
   meta as bestWindowAndDoorVisualizerMeta,
 } from "./best-window-and-door-visualizer";
+import BestLightingDesignSoftware, {
+  meta as bestLightingDesignSoftwareMeta,
+} from "./best-lighting-design-software";
 import BestStairDesignSoftware, {
   meta as bestStairDesignSoftwareMeta,
 } from "./best-stair-design-software";
@@ -320,6 +323,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-fence-design-software": "matus",
   "best-window-and-door-visualizer": "matus",
   "best-stair-design-software": "matus",
+  "best-lighting-design-software": "matus",
   "best-stl-repair-software": "matus",
 };
 
@@ -447,6 +451,7 @@ export const allPosts: Post[] = [
   { ...bestFenceDesignSoftwareMeta, Body: BestFenceDesignSoftware },
   { ...bestWindowAndDoorVisualizerMeta, Body: BestWindowAndDoorVisualizer },
   { ...bestStairDesignSoftwareMeta, Body: BestStairDesignSoftware },
+  { ...bestLightingDesignSoftwareMeta, Body: BestLightingDesignSoftware },
   { ...bestStlRepairSoftwareMeta, Body: BestStlRepairSoftware },
 ]
   .map((p) => ({
