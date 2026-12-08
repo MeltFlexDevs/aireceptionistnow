@@ -80,16 +80,18 @@ export function Ext({
   href,
   children,
   nofollow,
+  sponsored,
 }: {
   href: string;
   children: ReactNode;
   nofollow?: boolean;
+  sponsored?: boolean;
 }) {
   return (
     <a
       href={href}
       target="_blank"
-      rel={nofollow || OWN_PRODUCT.test(href) ? "noopener noreferrer nofollow" : "noopener noreferrer"}
+      rel={sponsored ? "noopener noreferrer sponsored" : nofollow || OWN_PRODUCT.test(href) ? "noopener noreferrer nofollow" : "noopener noreferrer"}
       className="text-[#1D1D1D] underline decoration-black/25 underline-offset-2 transition-colors hover:decoration-[#1D1D1D]"
     >
       {children}

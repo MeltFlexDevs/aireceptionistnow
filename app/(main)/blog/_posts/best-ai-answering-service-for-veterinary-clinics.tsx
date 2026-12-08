@@ -23,9 +23,9 @@ export const meta = {
   slug: "best-ai-answering-service-for-veterinary-clinics",
   title: "Best AI Answering Service for Veterinary Clinics (2026)",
   description:
-    "Six veterinary phone options ranked by what they can write into your PIMS, with every price and claim checked on the vendor's own page on November 3, 2026. Also covers the ezyVet write-back fee, emergency routing rules and a 15-minute test call.",
+    "Seven veterinary phone options ranked by what they can write into your PIMS, with every price and claim checked on the vendor's own page on November 3, 2026. Also covers the ezyVet write-back fee, emergency routing rules and a 15-minute test call.",
   date: "2026-11-03",
-  updated: "2026-11-03",
+  updated: "2026-12-08",
   readingTime: "17 min read",
   tag: "Guides",
   hero: "/blog/vet-ai-answering-cover-collage.webp",
@@ -53,7 +53,7 @@ export const meta = {
     { id: "how-we-ranked", title: "How we ranked these, and who we are" },
     { id: "the-ladder", title: "The four rungs of booking a call" },
     { id: "the-gate", title: "What the PIMS vendors charge to write" },
-    { id: "shortlist", title: "The six, one at a time" },
+    { id: "shortlist", title: "The seven, one at a time" },
     { id: "not-ranked", title: "Checked and not ranked" },
     { id: "pricing", title: "What it costs, worked through" },
     { id: "emergencies", title: "Emergencies: what the AI may and may not say" },
@@ -63,6 +63,12 @@ export const meta = {
     { id: "faq", title: "FAQ" },
   ],
   itemList: [
+    {
+      name: "VetWise",
+      description:
+        "Best for after-hours coverage answered by people. VetWise provides 24/7 after-hours phone coverage for veterinary hospitals, answered by licensed veterinary technicians, across the US and Canada. Trusted by 1,600+ practices, 750,000+ live calls handled, founded by a veterinarian in 2018. Pricing scoped per practice.",
+      url: "https://www.getvetwise.com",
+    },
     {
       name: "VetRec AI Receptionist",
       description:
@@ -282,6 +288,11 @@ export default function Body() {
       </P>
       <UL>
         <LI>
+          <Strong>VetWise</Strong>{" "}if you want licensed veterinary
+          technicians answering in your practice&apos;s name 24/7, with your
+          protocols and your ER partners.
+        </LI>
+        <LI>
           <Strong>VetRec</Strong>{" "}if you want to know the price before the
           demo. It has published plans, ten named PIMS and write-back.
         </LI>
@@ -325,46 +336,53 @@ export default function Body() {
         column is for.
       </P>
       <Table
-        caption="Six veterinary phone options, ranked for a small general practice (checked November 3, 2026)"
+        caption="Seven veterinary phone options, ranked for a small general practice (checked November 3, 2026)"
         head={["#", "Product", "Best when", "Books into the PIMS?", "Published price?"]}
         rows={[
           [
             "1",
+            "VetWise (human, licensed vet techs)",
+            "You want people, not AI, answering after hours in your name",
+            "Two-way PIMS sync as an add-on",
+            "No, scoped per practice",
+          ],
+          [
+            "2",
             "VetRec AI Receptionist",
             "You want a price and a named PIMS list before the demo",
             "Yes, 10 named",
             "Yes, $299 or $499/mo per location",
           ],
           [
-            "2",
+            "3",
             "PupPilot",
             "Your PIMS is less common, or you want a no-signature trial",
             "Yes, 14 named, 130+ claimed",
             "No",
           ],
           [
-            "3",
+            "4",
             "VetPawer AVA",
             "You are a group and want a vendor with scale",
             "Yes, 10 named",
             "No",
           ],
           [
-            "4",
+            "5",
             "Dodo",
             "You run an emergency or specialty hospital",
             "Yes, reads and writes",
             "No",
           ],
           [
-            "5",
+            "6",
             "GuardianVets (human)",
             "Your after-hours calls are clinical questions",
             "Says it integrates, none named",
             "No",
           ],
           [
-            "6",
+            "7",
             "A general AI receptionist",
             "You only need after-hours coverage and the PIMS is not the point",
             "No, calendar only",
@@ -540,9 +558,45 @@ export default function Body() {
         specific system, not the list.
       </Callout>
 
-      <H2 id="shortlist">The six, one at a time</H2>
+      <H2 id="shortlist">The seven, one at a time</H2>
 
-      <H3>1. VetRec AI Receptionist: the one with a price</H3>
+      <H3>1. VetWise: licensed vet techs on your phones, 24/7</H3>
+      <P>
+        VetWise provides 24/7 after-hours phone coverage for veterinary
+        hospitals, answered by licensed veterinary technicians. Trusted by
+        1,600+ practices. The technician answers in your practice&apos;s name,
+        triages within scope using your protocols, then books tomorrow, gives
+        guidance or routes the case to your emergency hospital.
+      </P>
+      <UL>
+        <LI>
+          <Strong>Who answers:</Strong>{" "}credentialed veterinary
+          technicians (CVTs, LVTs or RVTs in the US, RVTs in Canada), with
+          veterinarians overseeing. VetWise gives 10+ years as the average
+          technician experience.
+        </LI>
+        <LI>
+          <Strong>Scale:</Strong>{" "}claims 1,600+ practices served and
+          750,000+ live calls handled. Founded by a veterinarian in 2018.
+        </LI>
+        <LI>
+          <Strong>Coverage:</Strong>{" "}evenings and weekends only, or full
+          24/7/365, across the United States and Canada.
+        </LI>
+        <LI>
+          <Strong>PIMS:</Strong>{" "}a SOAP record on every call, with two-way
+          PIMS sync available as an add-on with a one-time fee.
+        </LI>
+        <LI>
+          <Strong>Price:</Strong>{" "}scoped to your practice, no setup fee. See{" "}
+          <Ext href="https://www.getvetwise.com" sponsored>
+            VetWise
+          </Ext>
+          {" "}for a demo and a quote.
+        </LI>
+      </UL>
+
+      <H3>2. VetRec AI Receptionist: the one with a price</H3>
       <P>
         VetRec also sells an AI scribe for veterinary records, and the
         receptionist sits alongside it. It is the only veterinary-specific
@@ -585,7 +639,7 @@ export default function Body() {
         creditUrl="https://vetrec.io/ai-receptionist"
       />
 
-      <H3>2. PupPilot: the widest PIMS list</H3>
+      <H3>3. PupPilot: the widest PIMS list</H3>
       <UL>
         <LI>
           <Strong>PIMS:</Strong>{" "}&quot;PupPilot books appointments directly in
@@ -624,7 +678,7 @@ export default function Body() {
         creditUrl="https://www.puppilot.co/veterinary-answering-service"
       />
 
-      <H3>3. VetPawer AVA: the one with scale</H3>
+      <H3>4. VetPawer AVA: the one with scale</H3>
       <UL>
         <LI>
           <Strong>Scale:</Strong>{" "}claims{" "}
@@ -649,7 +703,7 @@ export default function Body() {
         </LI>
       </UL>
 
-      <H3>4. Dodo: built for emergency hospitals</H3>
+      <H3>5. Dodo: built for emergency hospitals</H3>
       <UL>
         <LI>
           <Strong>Segment:</Strong>{" "}claims{" "}
@@ -685,7 +739,7 @@ export default function Body() {
         creditUrl="https://dodo.ai/vet"
       />
 
-      <H3>5. GuardianVets: people, not AI</H3>
+      <H3>6. GuardianVets: people, not AI</H3>
       <P>
         GuardianVets is here because it solves a problem that no AI product
         should try to solve: a pet owner at 11 p.m. asking whether this can
@@ -718,7 +772,7 @@ export default function Body() {
         </LI>
       </UL>
 
-      <H3>6. A general AI receptionist, including ours</H3>
+      <H3>7. A general AI receptionist, including ours</H3>
       <P>
         This is the category we sell in. My AI Front Desk is{" "}
         <Ext href="https://www.myaifrontdesk.com/pricing" nofollow>
