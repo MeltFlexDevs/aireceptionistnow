@@ -204,6 +204,7 @@ import BestDwgViewer, { meta as bestDwgViewerMeta } from "./best-dwg-viewer";
 import BestGarageDoorVisualizer, {
   meta as bestGarageDoorVisualizerMeta,
 } from "./best-garage-door-visualizer";
+import BestGCodeViewer, { meta as bestGCodeViewerMeta } from "./best-g-code-viewer";
 
 export type PostMeta = {
   slug: string;
@@ -331,6 +332,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-stl-repair-software": "matus",
   "best-dwg-viewer": "matus",
   "best-garage-door-visualizer": "matus",
+  "best-g-code-viewer": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -461,6 +463,7 @@ export const allPosts: Post[] = [
   { ...bestStlRepairSoftwareMeta, Body: BestStlRepairSoftware },
   { ...bestDwgViewerMeta, Body: BestDwgViewer },
   { ...bestGarageDoorVisualizerMeta, Body: BestGarageDoorVisualizer },
+  { ...bestGCodeViewerMeta, Body: BestGCodeViewer },
 ]
   .map((p) => ({
     ...p,

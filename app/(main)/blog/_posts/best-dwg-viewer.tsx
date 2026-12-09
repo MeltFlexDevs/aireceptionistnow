@@ -757,7 +757,10 @@ export default function Body() {
         <Internal href="/blog/best-stair-design-software">
           stair design software
         </Internal>{" "}
-        test goes further. And if quotes come in by phone while you are on
+        test goes further. Shops that also run CNC or 3D print jobs can see
+        our{" "}
+        <Internal href="/blog/best-g-code-viewer">G-code viewer</Internal>{" "}
+        test. And if quotes come in by phone while you are on
         site, see our guide to a{" "}
         <Internal href="/blog/contractor-answering-service">
           contractor answering service

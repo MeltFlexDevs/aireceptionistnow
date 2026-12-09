@@ -20,6 +20,7 @@ const TD_TOOLS = [
   "ai-technical-drawing-generator", "ai-technical-drawing-3d-printing", "ai-technical-drawing-clothes", "ai-technical-drawing-furniture",
   "ai-technical-drawing-machine-parts", "ai-technical-drawing-sheet-metal", "ai-technical-drawing-woodworking", "orthographic-drawing",
   "dxf-to-stl", "stl-to-dxf", "svg-to-dxf", "dwg-to-dxf", "dxf-viewer", "dwg-viewer", "stl-repair", "laser-cutting-cost-calculator",
+  "gcode-viewer", "gcode-to-stl",
 ];
 const TARGETS: Record<string, string> = {
   "td-start": `${TD}/?${UTM}`,
