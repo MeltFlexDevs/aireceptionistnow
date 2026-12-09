@@ -791,6 +791,10 @@ export default function Body() {
         <Internal href="/blog/best-fence-design-software">
           fence design software
         </Internal>{" "}
+        test. For garage doors, see our{" "}
+        <Internal href="/blog/best-garage-door-visualizer">
+          garage door visualizer
+        </Internal>{" "}
         test.
       </P>
 

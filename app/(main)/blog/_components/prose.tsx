@@ -169,7 +169,7 @@ export function Figure({
                 <a
                   href={creditUrl}
                   target="_blank"
-                  rel={OWN_PRODUCT.test(creditUrl) ? "noopener noreferrer nofollow" : "noopener noreferrer"}
+                  rel={OWN_PRODUCT.test(creditUrl) || /behance\.net/.test(creditUrl) ? "noopener noreferrer nofollow" : "noopener noreferrer"}
                   className="underline decoration-[#ddd] underline-offset-2 hover:text-[#1D1D1D]"
                 >
                   ({credit})
