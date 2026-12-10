@@ -678,6 +678,10 @@ export default function Body() {
         <Internal href="/blog/best-window-and-door-visualizer">
           window and door visualizer
         </Internal>{" "}
+        test. Building outdoor stairs to a deck? See our{" "}
+        <Internal href="/blog/best-deck-design-software">
+          deck design software
+        </Internal>{" "}
         test.
       </P>
 
