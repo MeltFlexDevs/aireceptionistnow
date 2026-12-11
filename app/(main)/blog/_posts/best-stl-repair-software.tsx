@@ -677,6 +677,9 @@ export default function Body() {
         <Internal href="/blog/missed-call-text-back">missed call text back</Internal>{" "}
         shows a cheap fix. For making new models from scratch, see our test of{" "}
         <Internal href="/blog/best-ai-cad-generator">AI CAD generators</Internal>.
+        Shops that cut flat parts from customer meshes should see our{" "}
+        <Internal href="/blog/best-stl-to-dxf-converter">STL to DXF converter</Internal>{" "}
+        test.
       </P>
 
       <H2 id="left-out">What we left out, and why</H2>
