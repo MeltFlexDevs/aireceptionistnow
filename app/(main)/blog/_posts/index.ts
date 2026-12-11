@@ -211,6 +211,9 @@ import BestDeckDesignSoftware, {
 import BestOrthographicDrawingSoftware, {
   meta as bestOrthographicDrawingSoftwareMeta,
 } from "./best-orthographic-drawing-software";
+import BestPergolaDesignSoftware, {
+  meta as bestPergolaDesignSoftwareMeta,
+} from "./best-pergola-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -341,6 +344,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-g-code-viewer": "matus",
   "best-deck-design-software": "matus",
   "best-orthographic-drawing-software": "matus",
+  "best-pergola-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -477,6 +481,7 @@ export const allPosts: Post[] = [
     ...bestOrthographicDrawingSoftwareMeta,
     Body: BestOrthographicDrawingSoftware,
   },
+  { ...bestPergolaDesignSoftwareMeta, Body: BestPergolaDesignSoftware },
 ]
   .map((p) => ({
     ...p,

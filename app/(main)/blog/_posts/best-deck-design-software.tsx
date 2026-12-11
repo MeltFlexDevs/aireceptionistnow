@@ -725,9 +725,13 @@ export default function Body() {
         <Internal href="/blog/contractor-answering-service">
           contractor answering service
         </Internal>{" "}
-        guide covers the options. If you also build stairs and fences, see our{" "}
+        guide covers the options. If you also build stairs, pergolas and fences, see our{" "}
         <Internal href="/blog/best-stair-design-software">
           stair design software
+        </Internal>
+        ,{" "}
+        <Internal href="/blog/best-pergola-design-software">
+          pergola design software
         </Internal>{" "}
         and{" "}
         <Internal href="/blog/best-fence-design-software">
