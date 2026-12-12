@@ -217,6 +217,9 @@ import BestPergolaDesignSoftware, {
 import BestStlToDxfConverter, {
   meta as bestStlToDxfConverterMeta,
 } from "./best-stl-to-dxf-converter";
+import BestCoffeeShopDesignSoftware, {
+  meta as bestCoffeeShopDesignSoftwareMeta,
+} from "./best-coffee-shop-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -349,6 +352,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-orthographic-drawing-software": "matus",
   "best-pergola-design-software": "matus",
   "best-stl-to-dxf-converter": "matus",
+  "best-coffee-shop-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -487,6 +491,7 @@ export const allPosts: Post[] = [
   },
   { ...bestPergolaDesignSoftwareMeta, Body: BestPergolaDesignSoftware },
   { ...bestStlToDxfConverterMeta, Body: BestStlToDxfConverter },
+  { ...bestCoffeeShopDesignSoftwareMeta, Body: BestCoffeeShopDesignSoftware },
 ]
   .map((p) => ({
     ...p,
