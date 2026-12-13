@@ -226,6 +226,9 @@ import BestSalonDesignSoftware, {
 import BestStepTo3mfConverter, {
   meta as bestStepTo3mfConverterMeta,
 } from "./best-step-to-3mf-converter";
+import BestGlbToStlConverter, {
+  meta as bestGlbToStlConverterMeta,
+} from "./best-glb-to-stl-converter";
 
 export type PostMeta = {
   slug: string;
@@ -361,6 +364,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-coffee-shop-design-software": "matus",
   "best-step-to-3mf-converter": "matus",
   "best-salon-design-software": "matus",
+  "best-glb-to-stl-converter": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -502,6 +506,7 @@ export const allPosts: Post[] = [
   { ...bestCoffeeShopDesignSoftwareMeta, Body: BestCoffeeShopDesignSoftware },
   { ...bestStepTo3mfConverterMeta, Body: BestStepTo3mfConverter },
   { ...bestSalonDesignSoftwareMeta, Body: BestSalonDesignSoftware },
+  { ...bestGlbToStlConverterMeta, Body: BestGlbToStlConverter },
 ]
   .map((p) => ({
     ...p,
