@@ -229,6 +229,9 @@ import BestStepTo3mfConverter, {
 import BestGlbToStlConverter, {
   meta as bestGlbToStlConverterMeta,
 } from "./best-glb-to-stl-converter";
+import BestRetailStoreDesignSoftware, {
+  meta as bestRetailStoreDesignSoftwareMeta,
+} from "./best-retail-store-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -365,6 +368,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-step-to-3mf-converter": "matus",
   "best-salon-design-software": "matus",
   "best-glb-to-stl-converter": "matus",
+  "best-retail-store-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -507,6 +511,10 @@ export const allPosts: Post[] = [
   { ...bestStepTo3mfConverterMeta, Body: BestStepTo3mfConverter },
   { ...bestSalonDesignSoftwareMeta, Body: BestSalonDesignSoftware },
   { ...bestGlbToStlConverterMeta, Body: BestGlbToStlConverter },
+  {
+    ...bestRetailStoreDesignSoftwareMeta,
+    Body: BestRetailStoreDesignSoftware,
+  },
 ]
   .map((p) => ({
     ...p,
