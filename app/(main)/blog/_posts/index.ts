@@ -235,6 +235,7 @@ import BestRetailStoreDesignSoftware, {
 import HouseRenderingCost3d, {
   meta as houseRenderingCost3dMeta,
 } from "./3d-house-rendering-cost";
+import StepToStl, { meta as stepToStlMeta } from "./step-to-stl";
 
 export type PostMeta = {
   slug: string;
@@ -373,6 +374,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "best-glb-to-stl-converter": "matus",
   "best-retail-store-design-software": "matus",
   "3d-house-rendering-cost": "matus",
+  "step-to-stl": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -520,6 +522,7 @@ export const allPosts: Post[] = [
     Body: BestRetailStoreDesignSoftware,
   },
   { ...houseRenderingCost3dMeta, Body: HouseRenderingCost3d },
+  { ...stepToStlMeta, Body: StepToStl },
 ]
   .map((p) => ({
     ...p,
