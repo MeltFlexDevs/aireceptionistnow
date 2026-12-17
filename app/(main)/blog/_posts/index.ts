@@ -239,6 +239,7 @@ import StepToStl, { meta as stepToStlMeta } from "./step-to-stl";
 import CedreoAlternatives, {
   meta as cedreoAlternativesMeta,
 } from "./cedreo-alternatives";
+import SldprtToStl, { meta as sldprtToStlMeta } from "./sldprt-to-stl";
 
 export type PostMeta = {
   slug: string;
@@ -379,6 +380,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "3d-house-rendering-cost": "matus",
   "step-to-stl": "matus",
   "cedreo-alternatives": "matus",
+  "sldprt-to-stl": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -528,6 +530,7 @@ export const allPosts: Post[] = [
   { ...houseRenderingCost3dMeta, Body: HouseRenderingCost3d },
   { ...stepToStlMeta, Body: StepToStl },
   { ...cedreoAlternativesMeta, Body: CedreoAlternatives },
+  { ...sldprtToStlMeta, Body: SldprtToStl },
 ]
   .map((p) => ({
     ...p,
