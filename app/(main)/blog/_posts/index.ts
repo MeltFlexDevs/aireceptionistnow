@@ -243,6 +243,7 @@ import SldprtToStl, { meta as sldprtToStlMeta } from "./sldprt-to-stl";
 import InteriorRenderingCost, {
   meta as interiorRenderingCostMeta,
 } from "./interior-rendering-cost";
+import DxfViewer, { meta as dxfViewerMeta } from "./dxf-viewer";
 
 export type PostMeta = {
   slug: string;
@@ -385,6 +386,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "cedreo-alternatives": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
+  "dxf-viewer": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -536,6 +538,7 @@ export const allPosts: Post[] = [
   { ...cedreoAlternativesMeta, Body: CedreoAlternatives },
   { ...sldprtToStlMeta, Body: SldprtToStl },
   { ...interiorRenderingCostMeta, Body: InteriorRenderingCost },
+  { ...dxfViewerMeta, Body: DxfViewer },
 ]
   .map((p) => ({
     ...p,
