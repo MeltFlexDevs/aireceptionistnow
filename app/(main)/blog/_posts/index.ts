@@ -244,6 +244,9 @@ import InteriorRenderingCost, {
   meta as interiorRenderingCostMeta,
 } from "./interior-rendering-cost";
 import DxfViewer, { meta as dxfViewerMeta } from "./dxf-viewer";
+import HotelRoomDesignSoftware, {
+  meta as hotelRoomDesignSoftwareMeta,
+} from "./hotel-room-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -387,6 +390,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
+  "hotel-room-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -539,6 +543,7 @@ export const allPosts: Post[] = [
   { ...sldprtToStlMeta, Body: SldprtToStl },
   { ...interiorRenderingCostMeta, Body: InteriorRenderingCost },
   { ...dxfViewerMeta, Body: DxfViewer },
+  { ...hotelRoomDesignSoftwareMeta, Body: HotelRoomDesignSoftware },
 ]
   .map((p) => ({
     ...p,
