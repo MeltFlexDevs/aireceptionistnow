@@ -696,6 +696,7 @@ export default function Body() {
           contractor answering service
         </Internal>{" "}
         covers who picks up. For 3D files, see our{" "}
+        <Internal href="/blog/step-viewer">STEP viewer ranking</Internal> and the{" "}
         <Internal href="/blog/sldprt-to-stl">SLDPRT to STL</Internal> test.
       </P>
 
