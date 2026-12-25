@@ -574,7 +574,12 @@ export default function Body() {
         If the part will be machined rather than printed, skip the mesh. Ask
         for STEP, or take TechDraw AI&apos;s STEP. Our{" "}
         <Internal href="/blog/step-to-stl">STEP to STL test</Internal> shows
-        what happens to accuracy when you mesh it later.
+        what happens to accuracy when you mesh it later. If you only need to
+        look at the file, use our{" "}
+        <Internal href="/blog/solidworks-viewer">
+          SolidWorks viewer checklist
+        </Internal>
+        .
       </P>
 
       <H2 id="not-tested">What about eDrawings, Onshape and CAD Exchanger?</H2>

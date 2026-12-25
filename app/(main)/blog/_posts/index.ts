@@ -256,6 +256,9 @@ import StepViewer, {
 import GymDesignSoftware, {
   meta as gymDesignSoftwareMeta,
 } from "./gym-design-software";
+import SolidworksViewer, {
+  meta as solidworksViewerMeta,
+} from "./solidworks-viewer";
 
 export type PostMeta = {
   slug: string;
@@ -403,6 +406,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "dental-office-design": "matus",
   "step-viewer": "matus",
   "gym-design-software": "matus",
+  "solidworks-viewer": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -559,6 +563,7 @@ export const allPosts: Post[] = [
   { ...dentalOfficeDesignMeta, Body: DentalOfficeDesign },
   { ...stepViewerMeta, Body: StepViewer },
   { ...gymDesignSoftwareMeta, Body: GymDesignSoftware },
+  { ...solidworksViewerMeta, Body: SolidworksViewer },
 ]
   .map((p) => ({
     ...p,
