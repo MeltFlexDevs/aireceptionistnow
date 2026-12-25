@@ -253,6 +253,9 @@ import DentalOfficeDesign, {
 import StepViewer, {
   meta as stepViewerMeta,
 } from "./step-viewer";
+import GymDesignSoftware, {
+  meta as gymDesignSoftwareMeta,
+} from "./gym-design-software";
 
 export type PostMeta = {
   slug: string;
@@ -399,6 +402,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "hotel-room-design-software": "matus",
   "dental-office-design": "matus",
   "step-viewer": "matus",
+  "gym-design-software": "matus",
 };
 
 // Every module, retired ones included. Retired posts stay registered only so
@@ -554,6 +558,7 @@ export const allPosts: Post[] = [
   { ...hotelRoomDesignSoftwareMeta, Body: HotelRoomDesignSoftware },
   { ...dentalOfficeDesignMeta, Body: DentalOfficeDesign },
   { ...stepViewerMeta, Body: StepViewer },
+  { ...gymDesignSoftwareMeta, Body: GymDesignSoftware },
 ]
   .map((p) => ({
     ...p,

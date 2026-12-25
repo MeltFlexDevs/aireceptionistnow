@@ -553,6 +553,10 @@ export default function Body() {
         For the same method on other business interiors, see our{" "}
         <Internal href="/blog/hotel-room-design-software">
           hotel room test
+        </Internal>
+        , our{" "}
+        <Internal href="/blog/gym-design-software">
+          gym design software comparison
         </Internal>{" "}
         and what studios charge in our{" "}
         <Internal href="/blog/interior-rendering-cost">
