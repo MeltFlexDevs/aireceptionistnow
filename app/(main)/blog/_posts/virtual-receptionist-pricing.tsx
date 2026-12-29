@@ -24,7 +24,7 @@ export const meta = {
   description:
     "Virtual receptionist pricing: live plans $25-$100/mo plus $1-$3.50/min (real bills $150-$700). AI receptionist pricing: $30-$300/mo flat, vendors compared.",
   date: "2026-07-25",
-  updated: "2026-10-04",
+  updated: "2026-12-29",
   readingTime: "13 min read",
   tag: "Guides",
   hero: "/blog/virtual-receptionist-pricing-hero.webp",
@@ -44,9 +44,13 @@ export const meta = {
     "ai receptionist pricing",
     "ai receptionist cost",
     "how much does an ai receptionist cost",
+    "cost of virtual receptionist vs ai",
+    "ai receptionist vs live receptionist cost",
+    "virtual receptionist rates",
   ],
   sections: [
     { id: "short-answer", title: "The short answer" },
+    { id: "virtual-vs-ai-cost", title: "Cost of a virtual receptionist vs AI" },
     { id: "what-is", title: "Live human or AI? Define it first" },
     { id: "pricing-models", title: "How virtual receptionists price" },
     { id: "real-bills", title: "Real monthly bills at three volumes" },
@@ -70,7 +74,7 @@ export const meta = {
     },
     {
       q: "Is a virtual receptionist cheaper than hiring a receptionist?",
-      a: "Dramatically. A full-time in-house receptionist earns about $37,000 a year before benefits, per the Bureau of Labor Statistics - roughly $3,100 a month for business-hours coverage only. A live virtual receptionist typically runs $150-$700 a month, and an AI receptionist $30-$300, both with extended or 24/7 hours. What you give up is everything else an in-person hire does: greeting visitors, admin work, and being a face for the business.",
+      a: "Dramatically. A full-time in-house receptionist earns a median $38,010 a year before benefits, per the Bureau of Labor Statistics (2025 median pay) - about $3,170 a month for business-hours coverage only. A live virtual receptionist typically runs $150-$700 a month, and an AI receptionist $30-$300, both with extended or 24/7 hours. What you give up is everything else an in-person hire does: greeting visitors, admin work, and being a face for the business.",
     },
     {
       q: "Do virtual receptionists charge per call or per minute?",
@@ -82,7 +86,7 @@ export const meta = {
     },
     {
       q: "How much does an AI receptionist cost?",
-      a: "Most small-business AI receptionist plans cost roughly $30 to $300 a month as a flat subscription with a bundle of minutes. As published on vendors' pricing pages in July 2026: Rosie ran $49 for 250 minutes, $149 for 1,000 and $299 for 2,000; Goodcall $79-$249 per agent with unlimited minutes but a cap on unique callers; My AI Front Desk's popular plan $99 for 200 voice minutes, then about $0.25 a minute; and our own plans €99 for 1,000 minutes or €299 for 3,000, with extra minutes at €0.09. Check what's included - booking, integrations, languages - before comparing headline prices.",
+      a: "Most small-business AI receptionist plans cost roughly $30 to $300 a month as a flat subscription with a bundle of minutes. As published on vendors' pricing pages on December 29, 2026: Rosie charges $49 for 250 minutes, $149 for 1,000 and $299 for 2,000; Goodcall $79, $129 and $299 a month for 100, 500 and 2,000 unique customers, with no per-minute charge; My AI Front Desk $99 for 200 voice minutes, then $0.25 a minute; and our own plans €99 for 1,000 minutes or €299 for 3,000, with extra minutes at €0.09. Check what's included - booking, integrations, languages - before comparing headline prices.",
     },
     {
       q: "Is an AI receptionist worth the cost?",
@@ -91,6 +95,14 @@ export const meta = {
     {
       q: "What add-ons increase virtual receptionist pricing?",
       a: "At many live services, bilingual answering adds roughly $0.25-$0.50 per minute or requires a higher tier, 24/7 coverage carries night, weekend, and holiday premiums, and appointment booking or CRM integration sit behind upgraded plans or per-feature fees. AI services more often include after-hours coverage, bilingual answering, and booking in the flat rate. Always ask for the all-in price with every feature you actually need before comparing providers.",
+    },
+    {
+      q: "What is the cost of a virtual receptionist vs AI?",
+      a: "At about 100 minutes of calls a month, the live virtual receptionist plans we read on December 29, 2026 cost $189 (PATLive), $329 (Abby Connect) and from $395 (Ruby). AI receptionist plans that cover the same volume cost $49 (Rosie), $79 (Goodcall) and $99 (My AI Front Desk). The gap widens with volume, because live plans bill each extra minute at about $2 or more.",
+    },
+    {
+      q: "What is the rate of a virtual receptionist?",
+      a: "Live virtual receptionist rates on December 29, 2026 ran from $1.49 to $2.99 per extra minute at PATLive, depending on the plan. Abby Connect bills overage at the plan's own rate, which works out to $3.28 a minute on its $164 plan for 50 minutes. Smith.ai bills per call instead: $8.50 to $11.50 for each call beyond the plan.",
     },
   ] satisfies FaqItem[],
 };
@@ -126,12 +138,43 @@ const sources: Source[] = [
     url: "https://www.myaifrontdesk.com/pricing",
     nofollow: true,
   },
+  {
+    title: "PATLive: live call answering plans and additional minute rates (read December 29, 2026)",
+    url: "https://www.patlive.com/pricing",
+    nofollow: true,
+  },
+  {
+    title: "Abby Connect: virtual receptionist pricing and Abby Minutes (read December 29, 2026)",
+    url: "https://www.abby.com/pricing",
+    nofollow: true,
+  },
+  {
+    title: "Ruby: virtual receptionist plans and pricing (read December 29, 2026)",
+    url: "https://www.ruby.com/plans-and-pricing/",
+    nofollow: true,
+  },
+  {
+    title: "Smith.ai: Virtual Receptionist pricing, per call (read December 29, 2026)",
+    url: "https://smith.ai/pricing/receptionists",
+    nofollow: true,
+  },
+  {
+    title: "Smith.ai: AI Receptionist pricing, per call (read December 29, 2026)",
+    url: "https://smith.ai/pricing/ai-receptionist",
+    nofollow: true,
+  },
 ];
 
 export default function Body() {
   return (
     <>
       <Lead>
+        Virtual receptionist pricing starts at $99 to $250 a month for 50 live
+        minutes at PATLive, Abby Connect and Ruby, read on December 29, 2026.
+        AI receptionist plans start at $49 to $99 a month at Rosie, Goodcall
+        and My AI Front Desk.
+      </Lead>
+      <P>
         &quot;Virtual receptionist pricing&quot; is one of those searches where
         every result is written by someone selling the thing, and we&apos;re no
         exception - we sell the AI kind. So here&apos;s the version with the
@@ -139,7 +182,7 @@ export default function Body() {
         bill once real calls flow, what AI plans cost instead, which add-ons
         quietly double a quote, and where a live human genuinely earns the
         premium. Use it as a checklist against any provider, including us.
-      </Lead>
+      </P>
 
       <KeyTakeaways
         items={[
@@ -160,8 +203,8 @@ export default function Body() {
             and CRM integration.
           </>,
           <>
-            Either option is a fraction of an in-house hire (~
-            <Strong>$37k/year before benefits</Strong>, per the BLS) - but
+            Either option is a fraction of an in-house hire (a median{" "}
+            <Strong>$38,010 a year before benefits</Strong>, per the BLS) - but
             live humans still win on empathy and judgment.
           </>,
         ]}
@@ -187,6 +230,138 @@ export default function Body() {
         understand about virtual receptionist cost is that the advertised
         base price and your actual bill are different numbers - the rest of
         this guide is about closing that gap before you sign.
+      </P>
+
+      <H2 id="virtual-vs-ai-cost">Cost of a virtual receptionist vs AI</H2>
+      <P>
+        <Strong>
+          Choose a live virtual receptionist if you take few calls and most
+          of them need human judgment. Choose an AI receptionist if your
+          volume is higher or you need nights and weekends.
+        </Strong>{" "}
+        At about 100 minutes a month, the live plans below cost $189 to $415.
+        The AI plans cost $49 to $99, and ours is €99.
+      </P>
+      <Table
+        caption="Virtual receptionist vs AI receptionist cost, prices read December 29, 2026"
+        head={[
+          "Service",
+          "Who answers",
+          "Entry plan",
+          "About 100 minutes (40 calls) a month",
+          "Extra usage",
+        ]}
+        rows={[
+          [
+            "PATLive",
+            "Live",
+            "$49 with no minutes, or $99 for 50 minutes",
+            "$189 (100 minute plan)",
+            "$2.09 a minute on that plan",
+          ],
+          [
+            "Abby Connect",
+            "Live, or AI at half the minute rate",
+            "$164 for 50 Abby Minutes",
+            "$329 (100 Abby Minutes)",
+            "Billed at the plan's minute rate, about $3.29",
+          ],
+          [
+            "Ruby",
+            "Live",
+            "From $250 for 50 minutes",
+            "From $395 (100 minute plan)",
+            "Not published",
+          ],
+          [
+            "Smith.ai Virtual Receptionist",
+            "Live",
+            "$300 for 30 calls",
+            "$415 (30 calls plus 10 extra)",
+            "$11.50 a call on that plan",
+          ],
+          [
+            "Rosie",
+            "AI",
+            "$49 for 250 minutes",
+            "$49",
+            "Not published",
+          ],
+          [
+            "Goodcall",
+            "AI",
+            "$79 for 100 unique customers",
+            "$79",
+            "$0.79 per extra customer, no minute charge",
+          ],
+          [
+            "My AI Front Desk",
+            "AI",
+            "$99 for 200 voice minutes",
+            "$99",
+            "$0.25 a minute",
+          ],
+          [
+            "Smith.ai AI Receptionist",
+            "AI",
+            "$50 for 25 calls",
+            "$95 (25 calls plus 15 extra)",
+            "$3.00 a call on that plan",
+          ],
+          [
+            "AI Receptionist Now (us)",
+            "AI",
+            "€99 for 1,000 minutes",
+            "€99",
+            "€0.09 a minute",
+          ],
+        ]}
+      />
+      <P>
+        Source: each vendor&apos;s pricing page, read December 29, 2026:{" "}
+        <Ext href="https://www.patlive.com/pricing" nofollow>
+          PATLive
+        </Ext>
+        ,{" "}
+        <Ext href="https://www.abby.com/pricing" nofollow>
+          Abby Connect
+        </Ext>
+        ,{" "}
+        <Ext href="https://www.ruby.com/plans-and-pricing/" nofollow>
+          Ruby
+        </Ext>
+        ,{" "}
+        <Ext href="https://smith.ai/pricing/receptionists" nofollow>
+          Smith.ai
+        </Ext>
+        ,{" "}
+        <Ext href="https://heyrosie.com/pricing" nofollow>
+          Rosie
+        </Ext>
+        ,{" "}
+        <Ext href="https://www.goodcall.com/pricing" nofollow>
+          Goodcall
+        </Ext>
+        ,{" "}
+        <Ext href="https://www.myaifrontdesk.com/pricing" nofollow>
+          My AI Front Desk
+        </Ext>{" "}
+        and <Internal href="/pricing">our pricing page</Internal>. The two
+        Smith.ai totals are our arithmetic from its per call prices. PATLive
+        counts 100 minutes as about 40 calls, and we used the same ratio.
+      </P>
+      <P>
+        The table leaves out what a price cannot show. A live receptionist
+        handles an upset caller better. An AI plan answers at 2 a.m. for the
+        same fee. If you want a person on every call, our guide to an{" "}
+        <Internal href="/blog/outsourced-receptionist">
+          outsourced receptionist
+        </Internal>{" "}
+        covers that route. Our guide on{" "}
+        <Internal href="/blog/how-to-replace-front-desk-receptionist-with-ai">
+          how to replace a front desk receptionist with AI
+        </Internal>{" "}
+        covers the AI route.
       </P>
 
       <H2 id="what-is">Live human or AI? Define the term first</H2>
@@ -231,9 +406,10 @@ export default function Body() {
       <H3>Live services: base fee + per-minute bundles</H3>
       <P>
         Nearly every live provider sells a monthly plan with a bundle of
-        &quot;receptionist minutes&quot; and bills overage per minute. The
-        effective rate typically lands between $2 and $3.50 a minute on
-        smaller bundles, falling toward $1-$2 on larger ones. Two details
+        &quot;receptionist minutes&quot; and bills overage per minute. On the
+        plans we read on December 29, 2026, the effective rate ran from $1.98
+        to $5.00 a minute on 50 minute bundles and from $1.75 to $3.60 on 200
+        minute bundles. PATLive was the low end and Ruby the high end. Two details
         decide more than the headline: how minutes are <em>rounded</em> (some
         round every call up to the next 30 or 60 seconds), and whether
         you&apos;re billed for the receptionist&apos;s <em>work time</em>{" "}
@@ -249,26 +425,26 @@ export default function Body() {
         ranges are so far apart.
       </P>
       <Table
-        caption="Typical live per-minute plans vs AI flat plans (US, approximate)"
+        caption="Live per-minute plans (PATLive, Abby Connect, Ruby, read December 29, 2026) vs typical AI flat plans"
         head={["Plan type", "Included minutes", "Typical monthly price", "Effective per-minute"]}
         rows={[
           [
             "Live - small bundle",
-            "~50 min",
-            "$100-$160",
-            "~$2.00-$3.20",
+            "50 min",
+            "$99 to $250",
+            "$1.98 to $5.00",
           ],
           [
             "Live - medium bundle",
-            "~100 min",
-            "$200-$300",
-            "~$2.00-$3.00",
+            "100 min",
+            "$189 to $395",
+            "$1.89 to $3.95",
           ],
           [
             "Live - large bundle",
-            "~200-250 min",
-            "$350-$550",
-            "~$1.50-$2.50",
+            "200 min",
+            "$349 to $720",
+            "$1.75 to $3.60",
           ],
           [
             "AI - entry plan",
@@ -376,13 +552,13 @@ export default function Body() {
       <H3>What published AI receptionist plans actually cost</H3>
       <P>
         Ranges are only useful up to a point, so here are real plans as
-        published on each vendor&apos;s pricing page when we checked in July
-        2026. Vendors change prices often - treat this as a snapshot and
+        published on each vendor&apos;s pricing page when we read them on
+        December 29, 2026. Vendors change prices often - treat this as a snapshot and
         verify before you buy. We&apos;re a competitor of all of them; the
         links go straight to their own pages.
       </P>
       <Table
-        caption="Published AI receptionist pricing, checked July 2026"
+        caption="Published AI receptionist pricing, read December 29, 2026"
         head={["Vendor", "Billing unit", "Published plans", "Note"]}
         rows={[
           [
@@ -393,15 +569,15 @@ export default function Body() {
           ],
           [
             "Goodcall",
-            "Per agent, capped unique callers",
-            "$79, $129, $249 per agent/month (100, 250, 500 unique callers)",
-            "Unlimited minutes; $0.50 per extra unique caller",
+            "Unique customers a month",
+            "$79, $129, $299 a month (100, 500, 2,000 unique customers)",
+            "No per-minute charge; extra customers $0.79, $0.26, $0.15 each",
           ],
           [
             "My AI Front Desk",
             "Minute bundle + overage",
             "$99/month for 200 voice minutes",
-            "About $0.25 per extra minute; a $20 plan is chat-first with no voice minutes",
+            "$0.25 per extra minute, or $79 a month billed annually; the only other plan is custom priced",
           ],
           [
             "AI Receptionist Now (us)",
@@ -425,8 +601,8 @@ export default function Body() {
           My AI Front Desk
         </Ext>{" "}
         and <Internal href="/pricing">our pricing page</Internal>. Notice how
-        little the headline numbers tell you on their own: one vendor&apos;s
-        &quot;unlimited minutes&quot; comes with a cap on callers, another
+        little the headline numbers tell you on their own: one vendor does
+        not meter minutes but bills by unique customers, another
         gates calendar booking behind its middle tier, and a 99-a-month
         headline buys 200 voice minutes at one vendor and 1,000 at another. Some vendors,
         such as Smith.ai, bill per call instead - we walk through how that
