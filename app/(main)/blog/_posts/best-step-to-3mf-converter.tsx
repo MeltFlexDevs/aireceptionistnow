@@ -307,7 +307,9 @@ export default function Body() {
         has a &quot;defined unit of scale and fully closed geometry&quot;, and
         it became the international standard ISO/IEC 25422:2025. Autodesk&apos;s
         Fusion help puts the difference plainly: an STL is &quot;a unitless
-        description of a triangulated 3D surface&quot;.
+        description of a triangulated 3D surface&quot;. Our{" "}
+        <Internal href="/blog/3mf-file">3MF file guide</Internal> shows what
+        is inside one.
       </P>
       <Table
         caption="What changes between STEP and 3MF, from the format pages read 12 December 2026"

@@ -256,6 +256,7 @@ import DentalOfficeDesign, {
 import StepViewer, {
   meta as stepViewerMeta,
 } from "./step-viewer";
+import ThreeMfFile, { meta as threeMfFileMeta } from "./3mf-file";
 import GymDesignSoftware, {
   meta as gymDesignSoftwareMeta,
 } from "./gym-design-software";
@@ -403,6 +404,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "step-to-stl": "matus",
   "cedreo-alternatives": "matus",
   "window-treatment-visualizer": "matus",
+  "3mf-file": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -569,6 +571,7 @@ export const allPosts: Post[] = [
   { ...gymDesignSoftwareMeta, Body: GymDesignSoftware },
   { ...solidworksViewerMeta, Body: SolidworksViewer },
   { ...windowTreatmentVisualizerMeta, Body: WindowTreatmentVisualizer },
+  { ...threeMfFileMeta, Body: ThreeMfFile },
 ]
   .map((p) => ({
     ...p,
