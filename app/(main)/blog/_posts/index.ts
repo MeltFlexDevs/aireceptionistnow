@@ -239,6 +239,9 @@ import StepToStl, { meta as stepToStlMeta } from "./step-to-stl";
 import CedreoAlternatives, {
   meta as cedreoAlternativesMeta,
 } from "./cedreo-alternatives";
+import WindowTreatmentVisualizer, {
+  meta as windowTreatmentVisualizerMeta,
+} from "./window-treatment-visualizer";
 import SldprtToStl, { meta as sldprtToStlMeta } from "./sldprt-to-stl";
 import InteriorRenderingCost, {
   meta as interiorRenderingCostMeta,
@@ -399,6 +402,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "3d-house-rendering-cost": "matus",
   "step-to-stl": "matus",
   "cedreo-alternatives": "matus",
+  "window-treatment-visualizer": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -564,6 +568,7 @@ export const allPosts: Post[] = [
   { ...stepViewerMeta, Body: StepViewer },
   { ...gymDesignSoftwareMeta, Body: GymDesignSoftware },
   { ...solidworksViewerMeta, Body: SolidworksViewer },
+  { ...windowTreatmentVisualizerMeta, Body: WindowTreatmentVisualizer },
 ]
   .map((p) => ({
     ...p,
