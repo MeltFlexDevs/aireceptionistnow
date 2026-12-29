@@ -23,9 +23,9 @@ export const meta = {
   slug: "google-voice-alternatives",
   title: "Google Voice Alternatives for Business (2026), Sorted by the Job",
   description:
-    "Twelve Google Voice alternatives with prices read on each vendor's own page on November 3, 2026: cheap second numbers from $7.99, team phone systems from $15 per user, and AI answering for the calls you miss. Includes how to port a Google Voice number out ($3) and who writes the other lists.",
+    "Twelve Google Voice alternatives with prices read on each vendor's own page on December 29, 2026: cheap second numbers from $7.99, team phone systems from $10 per user, and AI answering for the calls you miss. Includes how to port a Google Voice number out ($3) and who writes the other lists.",
   date: "2026-11-03",
-  updated: "2026-11-03",
+  updated: "2026-12-29",
   readingTime: "15 min read",
   tag: "Guides",
   hero: "/blog/google-voice-alternatives-cover-collage.webp",
@@ -44,11 +44,15 @@ export const meta = {
     "port google voice number",
     "quo vs google voice",
     "openphone vs google voice",
+    "sonetel vs google voice",
+    "google voice competitors",
+    "google voice alternative free",
   ],
   sections: [
     { id: "short-answer", title: "The short answer" },
     { id: "three-jobs", title: "Which job are you replacing it for?" },
     { id: "the-list", title: "The twelve, in one table" },
+    { id: "sonetel-vs-google-voice", title: "Sonetel vs Google Voice" },
     { id: "how-we-picked", title: "How we picked, and who we are" },
     { id: "phone-systems", title: "Phone systems, one at a time" },
     { id: "second-numbers", title: "Cheap second numbers" },
@@ -74,13 +78,13 @@ export const meta = {
     {
       name: "RingCentral RingEX",
       description:
-        "Most complete phone system. Core $20 per user per month billed annually ($30 monthly), with an AI Receptionist add-on that starts at $39. 14-day trial.",
+        "Most complete phone system. Core $20 per user per month billed annually ($30 monthly), with an AI Receptionist add-on that starts at $39 a month with 100 minutes included. 14-day trial.",
       url: "https://www.ringcentral.com/pricing/business-phone",
     },
     {
       name: "Nextiva",
       description:
-        "Strong monthly-billing option. NEXT Core $15 per user billed annually, $23 monthly, cancel anytime, AI conversations at $1.50 each.",
+        "Lowest per-user entry price among the team systems. Go $10 per user per month on annual billing, Business $25, and XBert AI at $1.50 per interaction after 10 free conversations.",
       url: "https://www.nextiva.com/nextiva-pricing",
     },
     {
@@ -117,11 +121,11 @@ export const meta = {
   faqs: [
     {
       q: "What is the best Google Voice alternative for a small business?",
-      a: "For a small team that wants a real business phone system, Quo (formerly OpenPhone) is the closest like-for-like replacement: $15 per user per month billed annually or $19 monthly, one local or toll-free number per user, shared inboxes, phone menus on the Business plan, and a published guide for porting a Google Voice number in. If you are outside the US and Canada, Dialpad is the better fit, with numbers in over 50 countries. If you need the most complete system, RingCentral RingEX starts at $20 per user billed annually. Prices checked on each vendor's page on November 3, 2026.",
+      a: "For a small team that wants a real business phone system, Quo (formerly OpenPhone) is the closest like-for-like replacement: $15 per user per month billed annually or $19 monthly, one local or toll-free number per user, shared inboxes, phone menus on the Business plan, and a published guide for porting a Google Voice number in. If you are outside the US and Canada, Dialpad is the better fit, with numbers in over 50 countries. If you need the most complete system, RingCentral RingEX starts at $20 per user billed annually. Prices checked on each vendor's page on December 29, 2026.",
     },
     {
       q: "Is there a free alternative to Google Voice for business?",
-      a: "Not one we would recommend for a business line. Google's own free plan is described as 'for personal, consumer use', and the free consumer apps are built for the same audience. The cheapest paid business numbers we found are Line2 at $7.99 a month billed annually and iPlum Standard at $8.99, both US and Canada only. A few paid services offer trials: Quo 7 days, Grasshopper 7 days with no credit card, RingCentral and Dialpad 14 days.",
+      a: "Not one we would recommend for a business line. Google's own free plan is described as 'for personal, consumer use', and the free consumer apps are built for the same audience. The cheapest paid business numbers we found are Line2 at $7.99 a month billed annually and iPlum Standard at $8.99, both US and Canada only. Sonetel's Basic plan is $0 per user, but you pay for each phone number and each call. A few paid services offer trials: Quo 7 days, Grasshopper 7 days with no credit card, RingCentral and Dialpad 14 days.",
     },
     {
       q: "Can I move my Google Voice number to another provider?",
@@ -129,15 +133,23 @@ export const meta = {
     },
     {
       q: "Which Google Voice alternative has an AI receptionist?",
-      a: "Several phone systems now sell one as an add-on. Quo includes its Sona AI agent with 1,000 automation credits a month, which Quo says is 10 calls, and sells more in packs. Ooma's AI Answering Service starts at $14.99 per account per month. RingCentral's AI Receptionist starts at $39, but the page does not say per what. Talkroute publishes the clearest rates: $39 to $199 a month and $0.30 to $0.40 per AI minute, still marked beta. Standalone AI receptionists such as Upfirst, Brilo and ours answer calls on their own number without replacing your phone system.",
+      a: "Several phone systems now sell one as an add-on. Quo includes its Sona AI agent with 1,000 automation credits a month, which Quo says is 10 calls, and sells more in packs. Ooma's AI Answering Service starts at $14.99 per account per month. RingCentral's AI Receptionist starts at $39 a month as a RingEX add-on, with 100 minutes included, or $49 a month on its own. Talkroute publishes the clearest rates: $39 to $199 a month and $0.30 to $0.40 per AI minute, still marked beta. Standalone AI receptionists such as Upfirst, Brilo and ours answer calls on their own number without replacing your phone system.",
     },
     {
       q: "Is Google Voice or Quo better for business?",
-      a: "Quo is built for business calling, Google Voice is built around Google Workspace. Quo costs $15 per user billed annually and includes shared numbers, a team inbox and an AI agent, with no Workspace required. Google Voice Starter is $10 per user but needs a paid Workspace plan on top, and the auto attendant and ring groups only start at Voice Standard ($20). If your company already lives in Workspace and only needs basic calling, Voice is cheaper. If calls are central to how you sell, Quo does more for the money.",
+      a: "Quo is built for business calling, Google Voice is built around Google Workspace. Quo costs $15 per user billed annually and includes shared numbers, a team inbox and an AI agent, with no Workspace required. Google Voice Starter is $10 per user, and a team needs a paid Workspace plan on top. Auto attendants and ring groups only start at Voice Standard ($20). One person in the US can buy Voice Starter alone for $10 a month. If your company already lives in Workspace and only needs basic calling, Voice is cheaper. If calls are central to how you sell, Quo does more for the money.",
     },
     {
       q: "Why are so many Google Voice alternatives lists written by AI companies?",
       a: "Because it is an easy keyword to rank for, and the companies writing the lists sell something nearby. Of the three vendor listicles near the top of Google for 'google voice alternative' on November 3, 2026, Brilo ranks itself first (for AI-automated inbound calls), Upfirst inserts itself between its fourth and fifth picks, and Ringly ranks itself seventh while selling only to Shopify stores. We sell an AI receptionist too, which is why we put it in a separate section, last, and say what it isn't: a phone system.",
+    },
+    {
+      q: "Sonetel vs Google Voice: which is better for a business?",
+      a: "Choose Sonetel if you need a team line without Google Workspace or a number in a country Google Voice does not cover. Choose Google Voice if you are one person in the US or your team already pays for Workspace. Sonetel Premium is $13.95 per user per month, or $9.95 billed annually, with one number per user. Google Voice Starter is $10 per user per month. Prices read on both pricing pages on December 29, 2026.",
+    },
+    {
+      q: "Who are Google Voice's main competitors?",
+      a: "For team calling, the main Google Voice competitors are Quo, Dialpad, RingCentral, Nextiva and Ooma, at $10 to $20 per user per month on each vendor's lowest listed plan. For a single second line they are Line2, iPlum and Grasshopper, from $7.99 a month. Google Voice itself is $10, $20 or $30 per user per month. Prices read on each vendor's page on December 29, 2026.",
     },
   ] satisfies FaqItem[],
 };
@@ -156,6 +168,10 @@ const sources: Source[] = [
   {
     title: "RingCentral: AI Receptionist (availability by country)",
     url: "https://www.ringcentral.com/ai-receptionist.html",
+  },
+  {
+    title: "RingCentral: AI Receptionist pricing ($39 add-on, $49 standalone, 100 minutes)",
+    url: "https://www.ringcentral.com/pricing/ai-receptionist",
   },
   { title: "Nextiva: pricing", url: "https://www.nextiva.com/nextiva-pricing" },
   {
@@ -177,6 +193,11 @@ const sources: Source[] = [
   { title: "Upfirst: pricing", url: "https://upfirst.ai/pricing" },
   { title: "Brilo: pricing", url: "https://www.brilo.ai/pricing" },
   { title: "Ringly: pricing", url: "https://www.ringly.io/pricing" },
+  { title: "Sonetel: pricing", url: "https://sonetel.com/en/pricing/" },
+  {
+    title: "Google Voice: plans and prices for one user and for teams",
+    url: "https://workspace.google.com/products/voice/",
+  },
   {
     title: "Google Voice Help: Identify Google Voice subscription types",
     url: "https://support.google.com/voice/answer/9249103?hl=en",
@@ -200,16 +221,24 @@ export default function Body() {
   return (
     <>
       <Lead>
+        The best Google Voice alternative for a small business team is Quo,
+        at $15 per user per month billed annually. Outside the US and Canada
+        it is Dialpad, and for one cheap second line it is Line2 or iPlum.
+      </Lead>
+      <P>
         People search for a Google Voice alternative for three different
         reasons. Some want a cheap business number that isn&apos;t
         &quot;for personal, consumer use&quot;. Some want a real phone system
         for a team. Some are tired of missed calls ending in voicemail. Most
         lists mix all three into one ranking, which is why they seem to
-        disagree. This one sorts twelve alternatives by the job, with every
-        price read on the vendor&apos;s own page on November 3, 2026. We sell
-        an AI receptionist, which does the third job and not the first two,
-        so it sits in its own section and not at the top of the list.
-      </Lead>
+        disagree.
+      </P>
+      <P>
+        This one sorts twelve alternatives by the job, with every price read
+        again on the vendor&apos;s own page on December 29, 2026. We sell an
+        AI receptionist, which does the third job and not the first two, so
+        it sits in its own section and not at the top of the list.
+      </P>
 
       <KeyTakeaways
         items={[
@@ -262,7 +291,7 @@ export default function Body() {
       <H2 id="three-jobs">Which job are you replacing it for?</H2>
       <Figure
         src="/blog/google-voice-alternatives-three-jobs.svg"
-        alt="Three jobs people mean by a Google Voice alternative. Job one, a cheap second number: Line2 from 7.99 dollars a month, iPlum from 8.99, Grasshopper True Solo from 14. Job two, a team phone system per user per month: Quo 15, Dialpad 15, Nextiva 15, RingCentral 20. Job three, someone to answer for you: AI add-ons such as Quo Sona, Ooma AI Answering from 14.99 and RingCentral AI Receptionist from 39, or standalone AI receptionists such as Upfirst from 24.95 for 30 calls, ours at 99 euros for 1,000 minutes and Brilo at 149 dollars for 600 minutes."
+        alt="Three jobs people mean by a Google Voice alternative. Job one, a cheap second number: Line2 from 7.99 dollars a month, iPlum from 8.99, Grasshopper True Solo from 14. Job two, a team phone system per user per month: Quo 15, Dialpad 15, Nextiva 10, RingCentral 20. Job three, someone to answer for you: AI add-ons such as Quo Sona, Ooma AI Answering from 14.99 and RingCentral AI Receptionist from 39, or standalone AI receptionists such as Upfirst from 24.95 for 30 calls, ours at 99 euros for 1,000 minutes and Brilo at 149 dollars for 600 minutes."
         width={1200}
         height={640}
         caption="Jobs 1 and 2 replace Google Voice. Job 3 fills the gap that Google Voice and most of its replacements leave: the call nobody picks up."
@@ -277,15 +306,15 @@ export default function Body() {
 
       <H2 id="the-list">The twelve, in one table</H2>
       <Table
-        caption="Google Voice alternatives, entry prices from each vendor's own page (November 3, 2026)"
+        caption="Google Voice alternatives, entry prices from each vendor's own page (December 29, 2026)"
         head={["Product", "Job", "Entry price", "Numbers", "AI answering"]}
         rows={[
           ["Quo", "Team system", "$15/user/mo annual, $19 monthly", "1 per user, US/CA calling", "Sona agent, 10 calls included"],
           ["Dialpad Connect", "Team system", "$15/user/mo annual", "50+ countries", "Custom-priced AI agents"],
-          ["RingCentral RingEX", "Team system", "$20/user/mo annual, $30 monthly", "Included", "AIR add-on from $39"],
-          ["Nextiva", "Team system", "$15/user/mo annual, $23 monthly", "Not stated on page", "$1.50 per AI conversation"],
+          ["RingCentral RingEX", "Team system", "$20/user/mo annual, $30 monthly", "Included", "AIR add-on from $39/mo, 100 minutes"],
+          ["Nextiva", "Team system", "$10/user/mo annual (Go plan)", "Not stated on page", "$1.50 per AI interaction"],
           ["Ooma Office", "Team system", "$19.95/user/mo + $29.95 activation", "1 per user + 1 toll-free", "From $14.99 per account"],
-          ["MightyCall", "Team system", "$20/user/mo annual, 3-user minimum", "3 on Core", "Call summaries only"],
+          ["MightyCall", "Team system", "$16/user/mo annual on a 35% offer (list $25), 3-user minimum", "3 on Core", "Call summaries only"],
           ["Grasshopper", "Solo / small", "$14/mo annual, $18 monthly", "1 on True Solo, US/CA", "Price not published"],
           ["Talkroute", "Solo / small", "$19/mo, 1 user", "1 on Basic", "$39-$199/mo, beta"],
           ["Line2", "Second number", "$7.99/mo annual", "US/CA", "None"],
@@ -302,12 +331,73 @@ export default function Body() {
         account add-on doesn&apos;t grow with the team.
       </Callout>
 
+      <P>
+        For reference, Google Voice itself costs{" "}
+        <Ext href="https://workspace.google.com/products/voice/">
+          $10, $20 or $30 per user per month
+        </Ext>{" "}
+        for Starter, Standard and Premier as a Workspace add-on. One person
+        in the US can buy Starter for $10 a month or Standard for $20 a
+        month with no Workspace plan.
+      </P>
+
+      <H2 id="sonetel-vs-google-voice">Sonetel vs Google Voice</H2>
+      <P>
+        Choose Sonetel if you need a team line without Google Workspace, or a
+        number in a country Google Voice does not cover. Choose Google Voice
+        if you are one person in the US, or your team already pays for
+        Workspace.
+      </P>
+      <P>
+        Sonetel is not one of the twelve above. People search for this pair
+        by name, so here are both pricing pages side by side.
+      </P>
+      <Table
+        caption="Sonetel vs Google Voice, from both vendors' own pages (December 29, 2026)"
+        head={["", "Sonetel", "Google Voice"]}
+        rows={[
+          ["Free plan", "Basic, $0 per user. You pay for each phone number and each call", "Basic, $0. For personal, consumer use, US only"],
+          ["First paid plan", "Premium, $13.95 per user per month, or $9.95 billed annually", "Starter, $10 per user per month"],
+          ["Next plan up", "Business, $39.95 per user per month, or $29.95 billed annually", "Standard $20, Premier $30 per user per month"],
+          ["Numbers included", "None on Basic, 1 per user on Premium, 5 per user on Business", "One number per user"],
+          ["Needs Google Workspace", "No", "Yes for more than one user. No for a single US user"],
+          ["Where it sells numbers", "Says: buy a business phone number anywhere in the world. No country count on the page", "US only for one user, 14 countries or regions as a Workspace add-on"],
+          ["Phone menu", "Voice response (IVR) on Premium and Business", "Auto attendants from Standard"],
+          ["AI on calls", "Call transcription and call summaries on Premium and Business", "AI call recording, transcription and summaries from Standard"],
+        ]}
+      />
+      <P>
+        Source:{" "}
+        <Ext href="https://sonetel.com/en/pricing/">Sonetel pricing</Ext>,{" "}
+        <Ext href="https://workspace.google.com/products/voice/">
+          Google Voice plans
+        </Ext>{" "}
+        and{" "}
+        <Ext href="https://support.google.com/voice/answer/9249103?hl=en">
+          Google&apos;s subscription types
+        </Ext>
+        , read December 29, 2026. We read the pages and did not test either
+        service on live calls.
+      </P>
+      <P>
+        Neither one picks up a call you miss. What a person or an AI costs
+        for that job is in{" "}
+        <Internal href="/blog/virtual-receptionist-pricing">
+          virtual receptionist pricing
+        </Internal>
+        , and what a lost call is worth is in{" "}
+        <Internal href="/blog/cost-of-a-missed-call">
+          the cost of a missed call
+        </Internal>
+        .
+      </P>
+
       <H2 id="how-we-picked">How we picked, and who we are</H2>
       <OL>
         <LI>
           <Strong>Only vendors&apos; own pages count.</Strong>{" "}Every price
           was read on the vendor&apos;s pricing or product page on November 3,
-          2026 and is linked below. Where a page doesn&apos;t publish something,
+          2026, read again on December 29, 2026 and is linked below. Where a page doesn&apos;t publish something,
           the table says so. Grasshopper&apos;s pricing page is only shown to
           US and Canadian visitors, so its prices come from Grasshopper&apos;s
           own plan summary page.
@@ -405,8 +495,13 @@ export default function Body() {
         </LI>
         <LI>
           <Strong>AI Receptionist (AIR):</Strong>{" "}an add-on on every plan
-          that &quot;starts at $39&quot;. The page doesn&apos;t say per user,
-          per number or per month. AIR is sold standalone in the US and
+          that &quot;starts at $39&quot;. RingCentral&apos;s{" "}
+          <Ext href="https://www.ringcentral.com/pricing/ai-receptionist">
+            AI Receptionist pricing page
+          </Ext>{" "}
+          gives the unit: $39 a month with 100 minutes included, then $0.50
+          a minute. On its own, without RingEX, it starts at $49 a month. AIR
+          is sold standalone in the US and
           Canada, and as an add-on only in the UK, Australia and the EU.
         </LI>
       </UL>
@@ -415,7 +510,7 @@ export default function Body() {
         alt="RingCentral pricing page section Extend any RingEX plan, with an AI Receptionist card saying Answer and route calls on any phone system, Starts at $39, next to Conversational Intelligence starting at $60"
         width={1200}
         height={947}
-        caption="'Starts at $39', with no unit. Ask whether that is per month, per user or per number, and what it includes."
+        caption="'Starts at $39', with no unit on this card. RingCentral's AI Receptionist pricing page gives it: per month, with 100 minutes included."
         credit="Screenshot: RingCentral pricing, November 3, 2026"
         creditUrl="https://www.ringcentral.com/pricing/business-phone"
       />
@@ -426,24 +521,25 @@ export default function Body() {
         </LI>
       </UL>
 
-      <H3>4. Nextiva: month-to-month without a big premium</H3>
+      <H3>4. Nextiva: the lowest per-user entry price</H3>
       <UL>
         <LI>
-          <Strong>Price:</Strong>{" "}NEXT Core $15 per user per month billed
-          annually, $23 monthly, &quot;cancel anytime&quot;. Engage is $25 and
-          $50.
+          <Strong>Price:</Strong>{" "}Go $10 per user per month on annual
+          billing, Business $25 and CX $75. Nextiva has replaced the NEXT
+          Core and Engage plans we listed in November.
         </LI>
         <LI>
           <Strong>AI:</Strong>{" "}XBert AI at{" "}
           <Ext href="https://www.nextiva.com/nextiva-pricing">
-            $1.50 per conversation
-          </Ext>
-          , with packages from 100 conversations a month.
+            $1.50 per interaction
+          </Ext>{" "}
+          after 10 free conversations, with packages from 100 conversations a
+          month.
         </LI>
         <LI>
-          <Strong>Watch:</Strong>{" "}the page shows a &quot;get up to 12 months
-          free&quot; promotion with an asterisk. Read the terms before you
-          compare it with anyone else&apos;s price.
+          <Strong>Watch:</Strong>{" "}the page says &quot;monthly billing
+          rates are higher&quot; but does not show them. Ask for the monthly
+          price before you compare it with anyone else&apos;s.
         </LI>
       </UL>
 
@@ -506,8 +602,9 @@ export default function Body() {
       <H3>Also checked</H3>
       <P>
         <Ext href="https://www.mightycall.com/pricing/">MightyCall</Ext>{" "}
-        starts at $20 per user billed annually with a three-user minimum,
-        so its real entry price is $60 a month. Zoom Phone also sells an AI
+        starts at $16 per user billed annually on a 35 percent offer (list
+        price $25), with a three-user minimum. Its real entry price is $48 a
+        month on the offer and $75 without it. Zoom Phone also sells an AI
         receptionist, but its US pricing page did not load for us in a form
         we could quote, so we left it out of the table.
       </P>
@@ -550,7 +647,7 @@ export default function Body() {
         Simplest if you are switching anyway: Quo&apos;s Sona (10 calls
         included), Ooma&apos;s AI Answering Service (from $14.99 per account),
         RingCentral&apos;s AIR (from $39), Talkroute (from $39) or Nextiva
-        ($1.50 per conversation). Ask each one what it does with a caller
+        ($1.50 per interaction). Ask each one what it does with a caller
         it can&apos;t help, and how you get the details.
       </P>
       <Figure
@@ -702,6 +799,11 @@ export default function Body() {
           <Strong>You need phone menus and ring groups inside Workspace.</Strong>{" "}
           Voice Standard at $20 per user does that, and its auto attendant can
           send after-hours calls to an answering service&apos;s number.
+        </LI>
+        <LI>
+          <Strong>You are one person in the US.</Strong>{" "}Google sells
+          Voice Starter at $10 a month and Standard at $20 a month to a
+          single user, with no Workspace plan. Standard adds auto attendants.
         </LI>
         <LI>
           <Strong>You answer your own phone and rarely miss calls.</Strong>{" "}

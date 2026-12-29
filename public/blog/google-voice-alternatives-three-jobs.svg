@@ -1,9 +1,9 @@
-<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" role="img" aria-label="Three different jobs people mean by a Google Voice alternative, with the lowest published entry prices checked November 3, 2026. Job one, a cheap second number for one person: Line2 from 7.99 dollars a month, iPlum from 8.99, Grasshopper True Solo from 14. Job two, a phone system for a team, priced per user per month: Quo 15, Dialpad 15, Nextiva 15, RingCentral 20. Job three, someone to answer when you can't: either an AI add-on to the phone system, such as Quo's Sona agent with 10 calls included, Ooma AI Answering from 14.99 dollars per account or RingCentral AI Receptionist from 39 dollars, or a standalone AI receptionist with its own number, such as Upfirst from 24.95 dollars for 30 calls, ours at 99 euros for 1,000 minutes, or Brilo at 149 dollars for 600 minutes. Most people need job one or two, and job three on top.">
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" role="img" aria-label="Three different jobs people mean by a Google Voice alternative, with the lowest published entry prices checked December 29, 2026. Job one, a cheap second number for one person: Line2 from 7.99 dollars a month, iPlum from 8.99, Grasshopper True Solo from 14. Job two, a phone system for a team, priced per user per month: Quo 15, Dialpad 15, Nextiva 10, RingCentral 20. Job three, someone to answer when you can't: either an AI add-on to the phone system, such as Quo's Sona agent with 10 calls included, Ooma AI Answering from 14.99 dollars per account or RingCentral AI Receptionist from 39 dollars, or a standalone AI receptionist with its own number, such as Upfirst from 24.95 dollars for 30 calls, ours at 99 euros for 1,000 minutes, or Brilo at 149 dollars for 600 minutes. Most people need job one or two, and job three on top.">
   <rect width="1200" height="640" fill="#fbfaff"/>
   <rect x="0.5" y="0.5" width="1199" height="639" fill="none" stroke="#ece7f6"/>
 
   <text x="60" y="58" font-size="26" font-weight="600" fill="#1a1a1a">"Google Voice alternative" means one of three jobs</text>
-  <text x="60" y="88" font-size="15.5" fill="#8a8398">Pick the job first. Lowest published entry prices, read on each vendor’s own pricing page, November 3, 2026.</text>
+  <text x="60" y="88" font-size="15.5" fill="#8a8398">Pick the job first. Lowest published entry prices, read on each vendor’s own pricing page, December 29, 2026.</text>
 
   <!-- column 1 -->
   <rect x="60" y="120" width="340" height="420" rx="14" fill="#ffffff" stroke="#e6e1f3" stroke-width="1.5"/>
@@ -32,7 +32,7 @@
     <line x1="458" y1="300" x2="742" y2="300" stroke="#f0ecf8"/>
     <text x="458" y="330" fill="#1a1a1a">Dialpad Standard</text><text x="742" y="330" fill="#55506a" text-anchor="end">$15/user</text>
     <line x1="458" y1="346" x2="742" y2="346" stroke="#f0ecf8"/>
-    <text x="458" y="376" fill="#1a1a1a">Nextiva Core</text><text x="742" y="376" fill="#55506a" text-anchor="end">$15/user</text>
+    <text x="458" y="376" fill="#1a1a1a">Nextiva Go</text><text x="742" y="376" fill="#55506a" text-anchor="end">$10/user</text>
     <line x1="458" y1="392" x2="742" y2="392" stroke="#f0ecf8"/>
     <text x="458" y="422" fill="#1a1a1a">RingCentral Core</text><text x="742" y="422" fill="#55506a" text-anchor="end">$20/user</text>
   </g>
