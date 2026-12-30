@@ -257,6 +257,7 @@ import StepViewer, {
   meta as stepViewerMeta,
 } from "./step-viewer";
 import ThreeMfFile, { meta as threeMfFileMeta } from "./3mf-file";
+import ThreeMfToStl, { meta as threeMfToStlMeta } from "./3mf-to-stl";
 import FireplaceVisualizer, {
   meta as fireplaceVisualizerMeta,
 } from "./fireplace-visualizer";
@@ -409,6 +410,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "window-treatment-visualizer": "matus",
   "3mf-file": "matus",
   "fireplace-visualizer": "matus",
+  "3mf-to-stl": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -577,6 +579,7 @@ export const allPosts: Post[] = [
   { ...windowTreatmentVisualizerMeta, Body: WindowTreatmentVisualizer },
   { ...threeMfFileMeta, Body: ThreeMfFile },
   { ...fireplaceVisualizerMeta, Body: FireplaceVisualizer },
+  { ...threeMfToStlMeta, Body: ThreeMfToStl },
 ]
   .map((p) => ({
     ...p,

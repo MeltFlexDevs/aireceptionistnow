@@ -392,6 +392,7 @@ export default function Post() {
       <UL>
         <LI><Strong>To print it:</Strong> a slicer. Prusa&apos;s help page calls 3MF &quot;the preferred file format&quot; for PrusaSlicer, and Bambu Studio keeps its own calibration models as 3MF.</LI>
         <LI><Strong>To look at it:</Strong> a slicer again, since it shows the size as well as the shape.</LI>
+        <LI><Strong>To turn it into an STL:</Strong> pick the tool with care. Our <Internal href="/blog/3mf-to-stl">3MF to STL experiment</Internal> got 19 wrong files out of 56.</LI>
         <LI><Strong>To see what it carries:</Strong> rename a copy to .zip. In the PrusaSlicer sample, the settings sat in a Metadata folder next to the preview picture.</LI>
       </UL>
       <VideoEmbed id="BABdR9d8Cp4" title="Why STL is dead and 3MF is the future of 3D printing" caption="Video: Prusa 3D on YouTube. Prusa sells printers and makes PrusaSlicer, so expect a maker's point of view." />
