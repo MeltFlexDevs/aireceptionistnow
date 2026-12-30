@@ -774,6 +774,10 @@ export default function Body() {
         <Internal href="/blog/interior-rendering-cost">
           interior rendering cost
         </Internal>
+        . Hearth dealers can use our{" "}
+        <Internal href="/blog/fireplace-visualizer">
+          fireplace visualizer guide
+        </Internal>
         .
       </P>
 

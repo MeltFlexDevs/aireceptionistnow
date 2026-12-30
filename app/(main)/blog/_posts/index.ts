@@ -257,6 +257,9 @@ import StepViewer, {
   meta as stepViewerMeta,
 } from "./step-viewer";
 import ThreeMfFile, { meta as threeMfFileMeta } from "./3mf-file";
+import FireplaceVisualizer, {
+  meta as fireplaceVisualizerMeta,
+} from "./fireplace-visualizer";
 import GymDesignSoftware, {
   meta as gymDesignSoftwareMeta,
 } from "./gym-design-software";
@@ -405,6 +408,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "cedreo-alternatives": "matus",
   "window-treatment-visualizer": "matus",
   "3mf-file": "matus",
+  "fireplace-visualizer": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -572,6 +576,7 @@ export const allPosts: Post[] = [
   { ...solidworksViewerMeta, Body: SolidworksViewer },
   { ...windowTreatmentVisualizerMeta, Body: WindowTreatmentVisualizer },
   { ...threeMfFileMeta, Body: ThreeMfFile },
+  { ...fireplaceVisualizerMeta, Body: FireplaceVisualizer },
 ]
   .map((p) => ({
     ...p,
