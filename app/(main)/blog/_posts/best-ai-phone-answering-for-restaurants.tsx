@@ -25,7 +25,7 @@ export const meta = {
   description:
     "Five AI phone products for restaurants, ranked by where the call ends - a message, a reservation, or an order in your POS. Plus what a restaurant answering service must handle: the rush, allergy calls, reservations and large parties.",
   date: "2026-08-25",
-  updated: "2026-10-04",
+  updated: "2026-12-30",
   readingTime: "21 min read",
   tag: "Guides",
   hero: "/blog/restaurant-phone-service-hero.webp",
@@ -46,9 +46,15 @@ export const meta = {
     "best ai phone answering restaurants",
     "slang ai alternative",
     "restaurant ai phone ordering",
+    "ai restaurant phone answering service",
+    "best restaurant answering service",
   ],
   sections: [
     { id: "the-ranking", title: "The ranking, in one table" },
+    {
+      id: "pricing-compared",
+      title: "AI restaurant phone answering service: vendors compared by price",
+    },
     { id: "the-fork", title: "Where does the call end?" },
     { id: "call-mix", title: "Seven callers, one line - and the rush" },
     { id: "how-we-ranked", title: "How we ranked these - and who we are" },
@@ -66,13 +72,13 @@ export const meta = {
     {
       name: "Loman",
       description:
-        "Best when the call has to end as an order inside your POS. Names Toast, Square, Clover, SpotOn, Shift4, Aloha by NCR, Olo, OpenTable and Resy. Ordering sits on the upper tier, and neither tier publishes a price.",
+        "Best when the call has to end as an order inside your POS. Names Toast, Square, Clover, SpotOn, Shift4, Aloha by NCR, Olo, OpenTable and Resy. Ordering sits on the Premium tier, which starts at $399 a month; Starter starts at $199. The exact rate is quoted.",
       url: "https://loman.ai/",
     },
     {
       name: "Slang.ai",
       description:
-        "Best when the call ends in a reservation or a question. The only vendor in the category publishing prices: Core from $399/mo and Premium from $599/mo per location. Integrates with OpenTable, SevenRooms, Tripleseat and Yelp - and no POS.",
+        "Best when the call ends in a reservation or a question. Core from $399/mo and Premium from $599/mo per location. Integrates with OpenTable, SevenRooms, Resy, Yelp, Tripleseat and Perfect Venue, and no POS.",
       url: "https://www.slang.ai/pricing",
     },
     {
@@ -84,7 +90,7 @@ export const meta = {
     {
       name: "PolyAI",
       description:
-        "Best for enterprise hospitality groups that want a custom-built agent. Priced per minute of ongoing use, quoted after a demo, spanning ten verticals rather than restaurants alone.",
+        "A general voice agent platform, not a restaurant product. Self-serve plans at $49, $199 and $299 per location a month with included minutes; Enterprise is custom and built for you. OpenTable is listed on the Scale plan, and no restaurant POS is named.",
       url: "https://poly.ai/pricing/",
     },
     {
@@ -105,11 +111,19 @@ export const meta = {
     },
     {
       q: "How much does AI phone answering for a restaurant cost?",
-      a: "Slang.ai is the only vendor in this comparison publishing figures: Core starting at $399 per month per location and Premium at $599, with enterprise quoted. Loman, ConverseNow and PolyAI all sell through a demo, though PolyAI states its ongoing pricing is per minute. A general packaged AI receptionist that answers questions and takes messages without touching a POS runs roughly €99-€299 per month. The spread is not margin - order-taking into a POS is materially harder to build and to support than answering a question about parking.",
+      a: "On the vendor pages read on December 30, 2026: Slang.ai starts at $399 (Core) and $599 (Premium) per location per month. Loman starts at $199 (Starter) and $399 (Premium, with ordering), and quotes the exact rate. PolyAI lists plans at $49, $199 and $299 per location a month with included minutes. ConverseNow publishes no price. A general packaged AI receptionist that answers questions and takes messages without touching a POS runs roughly €99 to €299 per month.",
+    },
+    {
+      q: "What is the best restaurant answering service?",
+      a: "It is the one that finishes your most common call. For phone orders into a POS, Maple Pro is $350 a month ($220 billed yearly) and Loman Premium starts at $399. For reservations, Slang.ai starts at $399 per location and books into OpenTable, SevenRooms, Resy or Yelp. If the phone only needs answering, Maple Voice is $150 a month, PolyAI Essentials is $49 with 250 minutes, and our own plan is €99. Prices were read on December 30, 2026.",
+    },
+    {
+      q: "Where can I compare restaurant AI phone agents by pricing?",
+      a: "Start with the vendors' own pricing pages, because third-party lists go out of date fast. The comparison table on this page puts seven vendors side by side as read on December 30, 2026. Five of them print a number: Maple, Loman (starting prices), Slang.ai, PolyAI and our own product. Hostie and ConverseNow show plans or a demo form, and no price.",
     },
     {
       q: "Does Slang.ai take takeout orders?",
-      a: "Not into a point-of-sale system, on the evidence of its own site. Slang.ai's integrations page lists OpenTable, SevenRooms, Tripleseat and Yelp - reservation and event platforms - and names no POS at all. Its own description of the product centres on answering guest enquiries and managing reservations, covering everything from hours and directions to promos and allergy information. That is a coherent product for a full-service restaurant taking bookings. It is the wrong product for a pizzeria whose phone volume is orders.",
+      a: "Not into a point-of-sale system, on the evidence of its own site. Slang.ai's integrations page lists OpenTable, SevenRooms, Resy, Yelp, Tripleseat and Perfect Venue - reservation and event platforms - and names no POS at all. Its own description of the product centres on answering guest enquiries and managing reservations, covering everything from hours and directions to promos and allergy information. That is a coherent product for a full-service restaurant taking bookings. It is the wrong product for a pizzeria whose phone volume is orders.",
     },
     {
       q: "Can an AI answer the phone for a restaurant during a dinner rush?",
@@ -160,6 +174,14 @@ const sources: Source[] = [
     url: "https://poly.ai/pricing/",
   },
   {
+    title: "Maple: pricing (Voice, Pro, Enterprise), read December 30, 2026",
+    url: "https://www.maple.inc/pricing",
+  },
+  {
+    title: "Hostie: plans (Essentials, Signature, Hospitality), read December 30, 2026",
+    url: "https://www.hostie.ai/pricing",
+  },
+  {
     title: "Toast: partner directory listing for Incept AI",
     url: "https://pos.toasttab.com/partners/directory/Incept%20AI",
   },
@@ -182,6 +204,14 @@ export default function Body() {
   return (
     <>
       <Lead>
+        The best AI restaurant phone answering service depends on where the
+        call has to end. For orders into your POS, Loman Premium starts at $399
+        a month and Maple Pro is $350 ($220 billed yearly). For reservations,
+        Slang.ai starts at $399 per location. For answering only, published
+        plans start between $49 and $199 a month. Prices were read on the vendor
+        pages on December 30, 2026.
+      </Lead>
+      <P>
         The phone in a restaurant rings hardest at exactly the moment nobody can
         pick it up, which is why this category exists and why so much of it is
         sold badly. Search for the best AI phone answering for restaurants and
@@ -192,7 +222,7 @@ export default function Body() {
         prices. We make one of the five things on this list, the simplest one,
         which places us last. Here is the ranking anyway, with every published
         price sourced and every missing one named as missing.
-      </Lead>
+      </P>
 
       <KeyTakeaways
         items={[
@@ -203,14 +233,14 @@ export default function Body() {
           </>,
           <>
             <Strong>Slang.ai does not connect to a POS.</Strong> Its own
-            integrations page lists OpenTable, SevenRooms, Tripleseat and Yelp.
-            That is a reservations product, correctly built, wrongly shortlisted
+            integrations page lists OpenTable, SevenRooms, Resy, Yelp, Tripleseat
+            and Perfect Venue. That is a reservations product, correctly built, wrongly shortlisted
             by pizzerias.
           </>,
           <>
-            <Strong>Order-taking is where the prices go quiet.</Strong> The one
-            vendor publishing figures is the reservations one. Everybody selling
-            POS write-back sells by demo.
+            <Strong>Order-taking now has starting prices.</Strong> Loman lists
+            Premium from $399 a month and Maple Pro is $350 a month. The exact
+            Loman rate is still quoted, and ConverseNow publishes nothing.
           </>,
           <>
             <Strong>Ask about 86&apos;d items and quote times, not
@@ -227,19 +257,19 @@ export default function Body() {
         forty-unit franchise group should read this table bottom-up.
       </P>
       <Table
-        caption="Five restaurant phone products, ranked for an independent (August 2026)"
+        caption="Five restaurant phone products, ranked for an independent (ranked August 2026, prices read December 30, 2026)"
         head={["#", "Product", "Best when the call ends in", "Published price?"]}
         rows={[
           [
             "1",
             "Loman",
             "An order inside your POS - Toast, Square, Clover, SpotOn, Olo",
-            "No",
+            "Starting prices only: from $199 and $399/mo",
           ],
           [
             "2",
             "Slang.ai",
-            "A reservation or a question - OpenTable, SevenRooms, Yelp, Tripleseat",
+            "A reservation or a question - OpenTable, SevenRooms, Resy, Yelp, Tripleseat",
             "Yes - $399 and $599/mo per location",
           ],
           [
@@ -252,7 +282,7 @@ export default function Body() {
             "4",
             "PolyAI",
             "A custom enterprise flow across more than the phone",
-            "No - per-minute, quoted",
+            "Yes: $49, $199 and $299/mo plans; Enterprise quoted",
           ],
           [
             "5",
@@ -262,6 +292,148 @@ export default function Body() {
           ],
         ]}
       />
+
+      <H2 id="pricing-compared">
+        AI restaurant phone answering service: vendors compared by price
+      </H2>
+      <P>
+        Choose Maple Pro ($350 a month, $220 billed yearly) or Loman Premium
+        (from $399) if callers place orders, and Slang.ai Core (from $399 per
+        location) if they book tables. Those are the published prices for the
+        two endings that need a write-back.
+      </P>
+      <P>
+        Use this table to compare restaurant AI phone agents by pricing. Maple
+        and Hostie are not in the ranked five and we did not rank them. They
+        are here because both have a public plan page, and Maple prints exact
+        prices.
+      </P>
+      <Table
+        caption="Restaurant AI phone answering vendors, as read on each vendor page on December 30, 2026"
+        head={[
+          "Vendor and plan",
+          "Published price",
+          "Minutes and calls",
+          "Orders into a POS",
+          "Reservations",
+        ]}
+        rows={[
+          [
+            "Maple Voice",
+            "$150/mo, or $85/mo billed yearly",
+            "Unlimited minutes, no per-minute fees",
+            "No",
+            "No",
+          ],
+          [
+            "Maple Pro",
+            "$350/mo, or $220/mo billed yearly",
+            "Unlimited minutes, no per-minute fees",
+            "Yes: Toast, Square, Clover, SpotOn, Shift4 Dine and others",
+            "OpenTable",
+          ],
+          [
+            "Loman Starter",
+            "Starts at $199/mo, exact rate quoted",
+            "Flat rate, no per-minute fees, up to 50 calls at once",
+            "No",
+            "No",
+          ],
+          [
+            "Loman Premium",
+            "Starts at $399/mo, exact rate quoted",
+            "Flat rate, no per-minute fees",
+            "Yes: the home page names Square, Toast, SpotOn and Clover",
+            "Yes: automated phone reservations",
+          ],
+          [
+            "Slang.ai Core",
+            "From $399/mo per location ($379 billed annually)",
+            "Not stated on the page",
+            "No POS listed",
+            "OpenTable, SevenRooms, Resy, Yelp",
+          ],
+          [
+            "Slang.ai Premium",
+            "From $599/mo per location ($539 billed annually)",
+            "Not stated on the page",
+            "No POS listed",
+            "Same four, plus private event leads to Tripleseat and Perfect Venue",
+          ],
+          [
+            "PolyAI Essentials",
+            "$49/mo",
+            "250 minutes, then 30 cents a minute; 5 calls at once",
+            "No POS named",
+            "None named (Google Calendar, Calendly)",
+          ],
+          [
+            "PolyAI Plus",
+            "$199/mo",
+            "1,000 minutes, then 25 cents a minute; 10 calls at once",
+            "No POS named",
+            "None named",
+          ],
+          [
+            "PolyAI Scale",
+            "$299/mo per location, 1 to 9 locations",
+            "1,500 minutes per location, then 20 cents a minute",
+            "No POS named",
+            "OpenTable",
+          ],
+          [
+            "Hostie (Essentials, Signature, Hospitality)",
+            "No price on the page",
+            "Not stated on the page",
+            "Takeout orders by phone or text; no POS named on the pricing page",
+            "Reservation integrations from Signature up, not named on the page",
+          ],
+          [
+            "ConverseNow",
+            "No price; a consultation form",
+            "Not stated on the page",
+            "Yes: voice ordering for restaurant brands",
+            "Not mentioned",
+          ],
+          [
+            "AI Receptionist Now (ours)",
+            "€99/mo or €299/mo",
+            "1,000 or 3,000 minutes, then €0.09 a minute",
+            "No",
+            "No: takes the details and sends them to you",
+          ],
+        ]}
+      />
+      <P>
+        Source: the pricing pages of{" "}
+        <Ext href="https://www.maple.inc/pricing">Maple</Ext>,{" "}
+        <Ext href="https://loman.ai/pricing">Loman</Ext>,{" "}
+        <Ext href="https://www.slang.ai/pricing">Slang.ai</Ext>,{" "}
+        <Ext href="https://poly.ai/pricing/">PolyAI</Ext> and{" "}
+        <Ext href="https://www.hostie.ai/pricing">Hostie</Ext>, the ConverseNow
+        home page and our own <Internal href="/pricing">pricing page</Internal>
+        , all read on December 30, 2026. We tested none of these on live calls
+        for this table. It repeats what each page says.
+      </P>
+      <P>
+        Both ordering vendors print the same break-even method: divide the plan
+        price by what you keep from one extra phone order. Maple&apos;s example
+        is $10 kept per order, so $350 takes 35 extra orders a month. Loman&apos;s
+        example is $20 kept, so $399 takes about 20.
+      </P>
+      <P>
+        Those $10 and $20 figures are example inputs on the vendor pages, not
+        results. Use your own margin, and count only orders you would otherwise
+        lose. For what a human service bills instead, see{" "}
+        <Internal href="/blog/answering-service-cost">
+          answering service cost
+        </Internal>{" "}
+        and{" "}
+        <Internal href="/blog/24-hour-answering-service#after-hours">
+          after hours answering service
+        </Internal>
+        .
+      </P>
 
       <H2 id="the-fork">Where does the call end?</H2>
       <P>
@@ -274,7 +446,7 @@ export default function Body() {
         alt="A branching diagram showing three endings for a restaurant phone call - a message, which needs no integration; a reservation, which needs write access to OpenTable, SevenRooms, Resy, Yelp or Tripleseat; and a transaction, which needs write access to a POS such as Toast, Square, Clover, SpotOn, Olo, PAR or NCR Aloha plus modifiers, 86'd items, quote times and payment"
         width={1200}
         height={630}
-        caption="The voices are all fine now. What separates these products is the write-back at the end of the call - and the further right you go, the fewer vendors publish a price."
+        caption="The voices are all fine now. What separates these products is the write-back at the end of the call."
         credit="Illustration by AI Receptionist Now"
       />
       <P>
@@ -375,7 +547,8 @@ export default function Body() {
         <LI>
           <Strong>First-party sources only.</Strong> Every figure below is from
           the vendor&apos;s own pricing page, product page or integrations page,
-          read in August 2026. Where a vendor does not publish a number, we say
+          first read in August 2026. Prices were read again on December 30,
+          2026. Where a vendor does not publish a number, we say
           so instead of borrowing one from another blog. A striking amount of the
           pricing circulating for this category traces back to nobody.
         </LI>
@@ -537,7 +710,7 @@ export default function Body() {
         branch. Its integration list is POS-first and specific - Toast, Square,
         Clover, SpotOn, Shift4, Aloha by NCR, Olo and Stream - with OpenTable and
         Resy alongside, so it reaches both endings rather than picking one. Its
-        pricing page states plainly: no per minute fees, no hidden costs.
+        pricing page states a flat monthly rate with no per-minute fees.
       </P>
       <P>
         The tier split tells you more than the marketing does. Starter is
@@ -552,43 +725,48 @@ export default function Body() {
         alt="Loman's pricing page showing two tiers - Starter, for basic call management, and Premium, for ordering and reservations - both priced 'Contact Us', with the Premium feature list including complete POS integration, secure payment over the phone and out-of-stock AI menu updates"
         width={1290}
         height={879}
-        caption="Two tiers, one honest map of the category, and no number on either. The features that separate them are precisely the five hard problems above."
+        caption="The page in August 2026: two tiers, one honest map of the category, and no number on either. Loman has since added starting prices of $199 and $399. The features that separate the tiers are precisely the five hard problems above."
         credit="Screenshot: loman.ai pricing, August 2026"
         creditUrl="https://loman.ai/pricing"
       />
       <P>
-        <Strong>The critical read:</Strong> neither tier publishes a price,
-        including the basic one, which is a choice. For a single-site restaurant
-        that means a sales call before you can even size the decision. And treat
-        every accuracy percentage in this category - Loman&apos;s pricing page
-        claims 99.6% order accuracy - as a vendor metric measured by the vendor
-        on their own definition of an error. It is not a lie; it is simply not
+        <Strong>The critical read:</Strong> the page now shows where each tier
+        starts, $199 for Starter and $399 for Premium, and nothing more. The
+        button under both still says Request Pricing, and the page says the
+        rate depends on a number of factors. So a single-site restaurant can
+        size the decision, and still needs a sales call for its real number.
+      </P>
+      <P>
+        Treat every accuracy percentage in this category - Loman&apos;s pricing
+        page claimed 99.6% order accuracy in August 2026 - as a vendor metric
+        measured by the vendor on their own definition of an error. It is not a lie; it is simply not
         something you can compare across vendors. Your Tuesday test is worth more
         than the number.
       </P>
 
       <H3>2. Slang.ai - the transparent one, for the other branch</H3>
       <P>
-        Slang.ai is the only product in this comparison that will tell you what
-        it costs without a meeting:{" "}
+        Slang.ai will tell you what it costs without a meeting:{" "}
         <Ext href="https://www.slang.ai/pricing">
           Core starting at $399 per month per location and Premium at $599
         </Ext>
-        , with enterprise quoted, and a claim that setup takes less than thirty
-        minutes. In a category this coy, publishing is worth something on its own.
+        , or $379 and $539 billed annually, with enterprise quoted, and a claim
+        that setup takes less than thirty minutes of your time. The plan cards
+        say Get a quote; the figures are in the FAQ on the same page.
       </P>
       <P>
         It is also unusually clear about what it is for. Its own description
         covers everything from hours and directions to reservations, promos and
-        allergy information, and its integrations page is four logos deep:
-        OpenTable, SevenRooms, Tripleseat and Yelp.
+        allergy information. Its integrations page now lists six: OpenTable,
+        SevenRooms, Resy and Yelp for reservations, Tripleseat and Perfect Venue
+        for private events.
       </P>
       <Figure
         src="/blog/slang-ai-integrations.webp"
         alt="Slang AI's integrations and partners page, showing four integrations - OpenTable, Tripleseat, SevenRooms and Yelp - all reservation and event platforms, with no point-of-sale system listed"
         width={1400}
         height={673}
-        caption="Four reservation platforms, no POS. This is the single most useful screenshot on this page: it is not a gap in the product, it is the product's definition - and it disqualifies Slang for a restaurant whose calls are orders."
+        caption="The page in August 2026: four reservation and event platforms, no POS. Resy and Perfect Venue have been added since, and still no POS. This is the single most useful screenshot on this page: it is not a gap in the product, it is the product's definition - and it disqualifies Slang for a restaurant whose calls are orders."
         credit="Screenshot: slang.ai integrations, August 2026"
         creditUrl="https://www.slang.ai/integrations"
       />
@@ -633,15 +811,19 @@ export default function Body() {
         verticals - consumer services, financial services, healthcare,
         hospitality, insurance, restaurants, retail, telecoms, travel, utilities -
         with use cases spanning authentication, billing, routing and order
-        management as well as bookings. Its pricing page is explicit about the
-        model:{" "}
-        <Ext href="https://poly.ai/pricing/">
-          ongoing use of the voice agent is priced on a per-minute basis
-        </Ext>
-        , inclusive of maintenance, performance improvements and 24/7 support.
+        management as well as bookings. Its{" "}
+        <Ext href="https://poly.ai/pricing/">pricing page</Ext> now lists
+        self-serve plans: Essentials at $49 a month with 250 minutes, Plus at
+        $199 with 1,000 minutes and Scale at $299 per location with 1,500
+        minutes. Extra minutes cost 30, 25 and 20 cents.
       </P>
       <P>
-        Per-minute is an honest meter and a demanding one. It means a busy month
+        On those three plans you build the agent yourself. PolyAI or a partner
+        builds it only on Enterprise, which is custom priced. OpenTable is
+        listed from Scale up, and the page names no restaurant POS.
+      </P>
+      <P>
+        Per-minute overage is an honest meter and a demanding one. It means a busy month
         costs more, which is correct in principle and unpleasant when it arrives
         in a quarter you already budgeted. It also means the vendor is exposed to
         their own inefficiency, which is a good incentive.
@@ -649,8 +831,8 @@ export default function Body() {
       <P>
         <Strong>The critical read:</Strong> a hospitality group with a contact
         centre and a brand voice worth designing should absolutely talk to them.
-        A restaurant should not, for the same reason it should not hire an
-        architect to hang a shelf. The build-versus-buy version of this argument,
+        A single restaurant that wants a finished restaurant product should not
+        start here, because below Enterprise you build the agent yourself. The build-versus-buy version of this argument,
         with the platform vendors, is in{" "}
         <Internal href="/blog/twilio-vs-dialpad-vs-freshworks-vs-eliseai">
           Twilio vs Dialpad vs Freshworks vs EliseAI
@@ -694,18 +876,18 @@ export default function Body() {
 
       <H2 id="pricing">What each one actually costs</H2>
       <Table
-        caption="Published pricing as of August 2026 - confirm before buying"
+        caption="Published pricing as of December 30, 2026 - confirm before buying"
         head={["Product", "What the vendor publishes", "What to expect"]}
         rows={[
           [
             "Slang.ai",
-            "Core from $399/mo, Premium from $599/mo per location; Enterprise custom. CAD and AUD rates listed.",
-            "Per location, monthly, with named reservation integrations. No POS.",
+            "Core from $399/mo, Premium from $599/mo per location ($379 and $539 billed annually); Enterprise custom.",
+            "Per location, cancel anytime, with named reservation integrations. No POS.",
           ],
           [
             "Loman",
-            "Nothing. Starter and Premium both say Contact Us. States no per-minute fees.",
-            "A sales call before a number. Ordering features sit on the upper tier.",
+            "Starter starts at $199, Premium starts at $399. Both say Request Pricing. States no per-minute fees.",
+            "A sales call before your exact number. Ordering features sit on Premium.",
           ],
           [
             "ConverseNow",
@@ -714,8 +896,8 @@ export default function Body() {
           ],
           [
             "PolyAI",
-            "Per-minute for ongoing use; rate quoted after a demo.",
-            "Usage meter, so the bill moves with your volume. Enterprise motion.",
+            "Essentials $49/mo (250 min), Plus $199/mo (1,000 min), Scale $299/mo per location (1,500 min). Extra minutes 30, 25 and 20 cents. Enterprise custom.",
+            "Included minutes plus a usage meter, so the bill moves with your volume. You build the agent yourself below Enterprise.",
           ],
           [
             "General packaged AI receptionist",
