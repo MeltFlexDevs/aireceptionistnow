@@ -25,7 +25,7 @@ export const meta = {
   description:
     "Do home service businesses need an AI receptionist, and which one? Ranked for contractors, starting with the one already inside your field service software - plus the emergency rules and trade-by-trade setup.",
   date: "2026-08-25",
-  updated: "2026-10-04",
+  updated: "2026-12-30",
   readingTime: "20 min read",
   tag: "Guides",
   hero: "/blog/home-services-dispatch-hero.webp",
@@ -46,9 +46,12 @@ export const meta = {
     "hvac ai answering service",
     "avoca ai alternative",
     "sameday ai alternative",
+    "best ai receptionist for hvac contractors",
+    "best ai receptionist for hvac companies",
   ],
   sections: [
     { id: "the-ranking", title: "The ranking, in one table" },
+    { id: "hvac", title: "Best AI receptionist for HVAC contractors and companies" },
     { id: "do-you-need-one", title: "Do you need one at all?" },
     { id: "what-changed", title: "What changed in the last eight months" },
     { id: "how-we-ranked", title: "How we ranked these - and who we are" },
@@ -78,13 +81,13 @@ export const meta = {
     {
       name: "Sameday AI",
       description:
-        "Best when you want a published price and native field-service scheduling. Launch from $449/mo with 500 minutes and 3 locations; Scale from $789/mo with 1,000 minutes and unlimited locations.",
+        "Best when you want a published price and native field-service scheduling. Launch from $449/mo with 500 minutes and 3 locations; Scale from $789/mo with 1,000 minutes and multiple locations.",
       url: "https://sameday.ai/pricing",
     },
     {
       name: "Rosie or Goodcall",
       description:
-        "Best for one to five trucks. Published SMB pricing - Rosie from $49/mo for 250 minutes, Goodcall from $79/mo per agent with unlimited minutes billed on unique callers. Zapier-level integrations, not FSM write-back.",
+        "Best for one to five trucks. Published SMB pricing: Rosie from $49/mo for 250 minutes, Goodcall from $79/mo with no minute meter, billed on unique customers. Zapier-level integrations, not FSM write-back.",
       url: "https://www.heyrosie.com/pricing",
     },
     {
@@ -100,6 +103,10 @@ export const meta = {
       a: "Check your field service software first, because the answer has changed. ServiceTitan introduced AI Virtual Agents in April 2026, Jobber launched its AI Receptionist in August 2025, and Housecall Pro pairs CSR AI with its own human answering service. A native agent books against live capacity and your real job types with no integration to build, which no third party can match. If your FSM has nothing, or its version is too limited, Avoca is the deepest third-party option for established shops, Sameday AI is the one that publishes a price, and Rosie or Goodcall fit one to five trucks.",
     },
     {
+      q: "What is the best AI receptionist for HVAC companies that integrates with ServiceTitan?",
+      a: "Test ServiceTitan's own AI Virtual Agents first. They book against adaptive capacity inside ServiceTitan, need no commitment and bill a per call usage fee. Among third parties, Avoca lists itself as a ServiceTitan Certified App and publishes no price, and Sameday AI lists Pro scheduling with ServiceTitan from $449 a month for 500 minutes. Wording and prices were read on the vendor pages on December 30, 2026.",
+    },
+    {
       q: "Do home service businesses need an AI receptionist?",
       a: "Most that lose calls while the crew is on a job or after hours do, because the thing an AI receptionist competes with is not a great office manager - it is voicemail and a phone ringing in an empty truck, and a homeowner with water on the floor rarely leaves a message before calling the next company. A solo operator arguably gets the most from one, since you physically cannot answer while you work. The honest exceptions: if you get a handful of calls a week from repeat customers who happily text you, voicemail plus a missed-call text-back may be enough, and if most of your phone traffic is high-touch commercial work, those calls deserve a person from the first ring.",
     },
@@ -109,7 +116,7 @@ export const meta = {
     },
     {
       q: "How much does an AI receptionist for contractors cost?",
-      a: "The published numbers span an order of magnitude. Rosie starts at $49 per month for 250 minutes, rising to $299 for 2,000. Goodcall runs $79 to $249 per agent per month with unlimited minutes, billed instead on unique callers - 100, 250 or 500 - and $0.50 per caller beyond. Sameday AI's Launch plan starts at $449 per month with 500 minutes and three locations, and Scale at $789 with 1,000 minutes. Avoca does not publish. ServiceTitan states no commitment is needed and charges a per-call usage fee. A general packaged AI receptionist runs €99-€299 a month.",
+      a: "The published numbers span an order of magnitude. Rosie starts at $49 per month for 250 minutes, rising to $299 for 2,000. Goodcall runs $79, $129 or $299 per month with no minute meter, billed instead on unique customers (100, 500 or 2,000), with extra customers at 79, 26 or 15 cents each. Jobber lists its Receptionist as a $99 per month add-on. Sameday AI's Launch plan starts at $449 per month with 500 minutes and three locations, and Scale at $789 with 1,000 minutes. Avoca does not publish. ServiceTitan states no commitment is needed and charges a per-call usage fee. A general packaged AI receptionist runs €99-€299 a month.",
     },
     {
       q: "Does an AI receptionist integrate with ServiceTitan?",
@@ -171,6 +178,14 @@ const sources: Source[] = [
     url: "https://www.goodcall.com/pricing",
   },
   {
+    title: "Jobber: pricing (plans and the Receptionist add-on), read December 30, 2026",
+    url: "https://www.getjobber.com/pricing/",
+  },
+  {
+    title: "Housecall Pro: CSR AI product page, read December 30, 2026",
+    url: "https://www.housecallpro.com/features/csr-ai/",
+  },
+  {
     title:
       "Harvard Business Review: The Short Life of Online Sales Leads (lead response time research)",
     url: "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
@@ -191,6 +206,14 @@ export default function Body() {
   return (
     <>
       <Lead>
+        The best AI receptionist for HVAC contractors and other home service
+        companies is usually the one already inside your field service software:
+        ServiceTitan AI Virtual Agents, Jobber Receptionist or Housecall Pro CSR
+        AI. If your software has none, Sameday AI starts at $449 a month with
+        ServiceTitan scheduling, and Rosie ($49) or Goodcall ($79) fit one to
+        five trucks. Prices were read on the vendor pages on December 30, 2026.
+      </Lead>
+      <P>
         Every ranked list of AI receptionists for contractors has the same
         problem: it was written by someone selling one, and it quietly skips the
         product most likely to be the right answer. Between August 2025 and April
@@ -201,7 +224,7 @@ export default function Body() {
         our own list. Everything below is sourced to the vendors&apos; own pages,
         with the numbers they publish and an explicit note wherever they publish
         nothing.
-      </Lead>
+      </P>
 
       <KeyTakeaways
         items={[
@@ -216,8 +239,8 @@ export default function Body() {
             what happens when the board is full.
           </>,
           <>
-            <Strong>The published prices span 6x.</Strong> $49 a month at Rosie,
-            $789 at Sameday&apos;s Scale tier. They are not the same product and
+            <Strong>The published prices run from $49 to $789 a month.</Strong>{" "}
+            $49 at Rosie, $789 at Sameday&apos;s Scale tier. They are not the same product and
             the gap is mostly field-service write-back.
           </>,
           <>
@@ -271,6 +294,111 @@ export default function Body() {
           ],
         ]}
       />
+
+      <H2 id="hvac">Best AI receptionist for HVAC contractors and companies</H2>
+      <P>
+        Choose the agent inside your field service software if your HVAC
+        company runs on ServiceTitan, Jobber or Housecall Pro. Choose Avoca or
+        Sameday AI if you want a third party that books into ServiceTitan.
+        Choose Rosie or Goodcall if you run one to five trucks without that
+        software.
+      </P>
+      <P>
+        HVAC is the trade where this choice matters most. Calls pile up in the
+        first heat wave and the first freeze, which is when the board is already
+        full. An agent that cannot see the board books jobs you cannot staff.
+      </P>
+      <Table
+        caption="AI receptionists for HVAC companies, as read on each vendor page on December 30, 2026"
+        head={["Option", "What its page says", "Price on the page", "Books into"]}
+        rows={[
+          [
+            "ServiceTitan AI Virtual Agents",
+            "Books and reschedules against adaptive capacity. Can ask follow-up questions such as the age of the HVAC unit",
+            "No rate card. No commitment, a per call usage fee",
+            "ServiceTitan",
+          ],
+          [
+            "Jobber Receptionist",
+            "Answers calls and texts 24/7 and books visits. The page demo books a same-day emergency HVAC visit",
+            "$99 a month add-on on Core, Connect and Grow",
+            "Jobber",
+          ],
+          [
+            "Housecall Pro CSR AI",
+            "Answers calls and books jobs 24/7 from your services, hours and availability",
+            "Not on the product page",
+            "Housecall Pro",
+          ],
+          [
+            "Avoca",
+            "Names HVAC and plumbing. Its Custom Capacity feature reads the dispatch board",
+            "Not published. Book a demo",
+            "ServiceTitan (Certified App), Housecall Pro, FieldRoutes, PestPac",
+          ],
+          [
+            "Sameday AI",
+            "Lists HVAC among its trades. English and Spanish on both paid plans",
+            "From $449 a month for 500 minutes, $789 for 1,000",
+            "Pro scheduling (ServiceTitan etc)",
+          ],
+          [
+            "Rosie",
+            "Lists HVAC among its industries. Books appointments on your calendar from the $149 plan",
+            "$49, $149 or $299 a month for 250, 1,000 or 2,000 minutes",
+            "A calendar, plus Zapier",
+          ],
+          [
+            "Goodcall",
+            "A general small business phone agent with no minute meter",
+            "$79, $129 or $299 a month for 100, 500 or 2,000 unique customers",
+            "1, 5 or 15 external tools, by plan",
+          ],
+        ]}
+      />
+      <P>
+        Source: the vendor pages of{" "}
+        <Ext href="https://www.servicetitan.com/blog/webinar-recap-ai-virtual-agents-call-booking">
+          ServiceTitan
+        </Ext>
+        , <Ext href="https://www.getjobber.com/pricing/">Jobber</Ext>,{" "}
+        <Ext href="https://www.housecallpro.com/features/csr-ai/">
+          Housecall Pro
+        </Ext>
+        , <Ext href="https://www.avoca.ai/">Avoca</Ext>,{" "}
+        <Ext href="https://sameday.ai/pricing">Sameday AI</Ext>,{" "}
+        <Ext href="https://www.heyrosie.com/pricing">Rosie</Ext> and{" "}
+        <Ext href="https://www.goodcall.com/pricing">Goodcall</Ext>, read on
+        December 30, 2026. We did not test these seven products on live HVAC
+        calls.
+      </P>
+      <P>
+        <Strong>If you run ServiceTitan.</Strong> Start with its own AI Virtual
+        Agents. ServiceTitan reports a 70% booking rate when capacity problems
+        are counted and 90% without them. Those are the vendor&apos;s own
+        numbers, so check them against your calls.
+      </P>
+      <P>
+        Two third parties name ServiceTitan on their own pages. Avoca lists
+        itself as a Certified App. Sameday AI lists Pro scheduling with
+        ServiceTitan on both paid plans. Ask each one what its booking does that
+        the native agent does not.
+      </P>
+      <P>
+        <Strong>If you run one to five trucks.</Strong> On Jobber, the
+        Receptionist add-on is $99 a month. With no field service software,
+        Rosie at $49 or Goodcall at $79 answers the phone, and Rosie books onto
+        your calendar from the $149 plan.
+        The HVAC call setup is in our{" "}
+        <Internal href="/blog/home-services-answering-service#hvac">
+          HVAC answering service guide
+        </Internal>
+        , and night cover is in{" "}
+        <Internal href="/blog/24-7-ai-receptionist">
+          24/7 AI receptionist
+        </Internal>
+        .
+      </P>
 
       <H2 id="do-you-need-one">Do you need one at all?</H2>
       <P>
@@ -383,7 +511,7 @@ export default function Body() {
         <LI>
           <Strong>First-party sources only.</Strong> Every number below comes
           from a vendor pricing page, product page or announcement read in August
-          2026. Where a vendor publishes nothing, we say so rather than repeating
+          2026. The prices were read again on December 30, 2026. Where a vendor publishes nothing, we say so rather than repeating
           a figure from another blog. Several widely-cited prices for this
           category do not appear on any vendor site we could find.
         </LI>
@@ -516,11 +644,11 @@ export default function Body() {
         <Ext href="https://sameday.ai/pricing">
           Launch starting at $449 per month
         </Ext>{" "}
-        with 500 minutes, three locations and unlimited users; Scale at $789 with
-        1,000 minutes, unlimited locations and voice cloning; Enterprise quoted,
+        with 500 minutes and three locations; Scale at $789 with 1,000 minutes,
+        multiple locations and voice cloning; Enterprise quoted,
         adding multilingual voices, advanced analytics and API access. Pro
-        scheduling with ServiceTitan is listed on both paid tiers, and the page
-        promises zero surprise fees.
+        scheduling with ServiceTitan is listed on both paid tiers, and overage is
+        billed at the plan&apos;s per minute rate.
       </P>
       <P>
         <Strong>The critical read:</Strong> price the minutes, not the plan. 500
@@ -551,11 +679,11 @@ export default function Body() {
       <P>
         <Strong>Goodcall</Strong> takes an unusual and rather clever meter:{" "}
         <Ext href="https://www.goodcall.com/pricing">
-          $79, $129 or $249 per agent per month
+          $79, $129 or $299 a month
         </Ext>{" "}
-        (roughly 15% less annually) with unlimited minutes and tokens, billed
-        instead on unique customers - 100, 250 or 500 a month, then $0.50 per
-        additional caller. For a trade whose callers rarely ring twice, that is
+        with no charge for minutes, calls or tokens, billed instead on unique
+        customers: 100, 500 or 2,000 a month, then 79, 26 or 15 cents per
+        additional customer. For a trade whose callers rarely ring twice, that is
         worth modelling; for one with a repeat maintenance base, it is a
         genuinely cheap meter.
       </P>
@@ -598,7 +726,7 @@ export default function Body() {
 
       <H2 id="pricing">What each one actually costs</H2>
       <Table
-        caption="Published pricing as of August 2026 - confirm before buying"
+        caption="Published pricing, read on the vendor pages on December 30, 2026. Confirm before buying"
         head={["Option", "What the vendor publishes", "The meter"]}
         rows={[
           [
@@ -608,8 +736,8 @@ export default function Body() {
           ],
           [
             "Jobber AI Receptionist",
-            "Add-on to any plan; included at no additional cost on Plus; no per-minute fees",
-            "Bundled into the plan",
+            "$99/mo add-on on Core, Connect and Grow; the 2025 launch announcement said it is included on Plus",
+            "Flat monthly add-on",
           ],
           [
             "Avoca",
@@ -618,7 +746,7 @@ export default function Body() {
           ],
           [
             "Sameday AI",
-            "Launch from $449/mo (500 min, 3 locations); Scale from $789/mo (1,000 min, unlimited locations)",
+            "Launch from $449/mo (500 min, 3 locations); Scale from $789/mo (1,000 min, multiple locations)",
             "Monthly, banded by minutes",
           ],
           [
@@ -628,8 +756,8 @@ export default function Body() {
           ],
           [
             "Goodcall",
-            "$79 / $129 / $249 per agent per month, ~15% off annually; unlimited minutes",
-            "Unique callers - 100 / 250 / 500, then $0.50 each",
+            "$79 / $129 / $299 per month; no charge for minutes, calls or tokens",
+            "Unique customers: 100 / 500 / 2,000, then 79, 26 or 15 cents each",
           ],
           [
             "General packaged AI receptionist",
