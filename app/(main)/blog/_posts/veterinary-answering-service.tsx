@@ -25,7 +25,7 @@ export const meta = {
   description:
     "How a vet answering service handles after-hours emergencies, daytime overflow and mixed-animal on-call - and when you need a vet-tech triage line instead.",
   date: "2026-07-28",
-  updated: "2026-11-03",
+  updated: "2026-12-31",
   readingTime: "14 min read",
   tag: "Industries",
   hero: "/blog/veterinary-answering-service-hero.webp",
@@ -45,9 +45,15 @@ export const meta = {
     "veterinary answering service with vet techs",
     "veterinary call overflow service",
     "mixed animal after hours answering service",
+    "after hours answering services for veterinary offices",
+    "veterinarian emergency answering service",
   ],
   sections: [
     { id: "short-answer", title: "The short answer" },
+    {
+      id: "emergency-services",
+      title: "Emergency and after-hours services compared",
+    },
     { id: "why-missed", title: "Why vet clinics miss calls" },
     { id: "no-advice", title: "The no-medical-advice rule" },
     { id: "triage", title: "Routing rules for veterinary calls" },
@@ -68,7 +74,7 @@ export const meta = {
     },
     {
       q: "How much does a veterinary answering service cost?",
-      a: "It depends on the kind. On prices published November 3, 2026: VetRec, a veterinary AI receptionist that books into the PIMS, charges $299 a month for up to 500 interactions or $499 for up to 1,000, per location, with extra interactions at $0.65. General AI receptionists that book into a calendar start around $99 a month (My AI Front Desk: $99 for 200 minutes). Live operator services bill by the minute or call - Ruby lists $395 for 100 minutes, Smith.ai $300 for 30 calls. Technician-staffed triage lines such as GuardianVets do not publish prices. For scale, the BLS median wage for a veterinary assistant was $38,150 a year in May 2025.",
+      a: "It depends on the kind. On prices published December 31, 2026: VetRec, a veterinary AI receptionist that books into the PIMS, charges $299 a month for up to 500 interactions or $499 for up to 1,000, per location, with extra interactions at $0.65. General AI receptionists that book into a calendar start around $99 a month (My AI Front Desk: $99 for 200 minutes). Live operator services bill by the minute or by the call: Ruby lists $405 for 100 minutes and Smith.ai $300 for 30 calls. Technician-staffed after-hours lines such as GuardianVets and VetWise do not publish a price, and VetWise says its pricing is scoped to each practice. For scale, the BLS median wage for a veterinary assistant was $38,150 a year in May 2025.",
     },
     {
       q: "Can an answering service give advice about my pet's symptoms?",
@@ -93,6 +99,14 @@ export const meta = {
     {
       q: "How does after-hours answering work for a mixed-animal practice?",
       a: "Differently from a small-animal clinic. There is often no farm-animal emergency hospital to refer to, so the service dispatches instead of referring: it captures exactly where the animal is and how to get there, the species and what the caller is seeing, pages the on-call veterinarian, and escalates to a backup if the page isn't acknowledged within the time your practice sets. It never estimates how serious the situation is.",
+    },
+    {
+      q: "What is a veterinary emergency answering service?",
+      a: "A veterinary emergency answering service picks up when the clinic is closed or the lines are full and gets urgent callers to care fast. There are three kinds. Lines staffed by veterinary technicians, such as GuardianVets and VetWise, triage the call against your protocols and send a true emergency to your emergency hospital or on-call veterinarian. AI receptionists and general answering bureaus do not assess anything. They give the emergency hospital's details or page the on-call vet by rules your doctors wrote.",
+    },
+    {
+      q: "How do I set up an after-hours answering service for my veterinary clinic?",
+      a: "Four steps. First, a veterinarian writes the routing rules: which reported situations get the emergency referral, which get a same-day slot and which book as routine. Second, load the emergency hospital's name, address and number, a poison line and your refill policy. Third, forward the line after close with your carrier's or phone system's call forwarding. Fourth, place the hard test calls yourself (a poisoning, a grief call, an owner asking if it is serious) and read the transcripts weekly for the first month.",
     },
   ] satisfies FaqItem[],
 };
@@ -154,12 +168,41 @@ const sources: Source[] = [
       "Harvard Business Review: The Short Life of Online Sales Leads (lead response-time research)",
     url: "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
   },
+  {
+    title:
+      "GuardianVets: after-hours veterinary answering service (read December 31, 2026)",
+    url: "https://www.guardianvets.com/veterinary-after-hours-answering-service",
+  },
+  {
+    title:
+      "VetWise: pricing for after-hours veterinary answering (read December 31, 2026)",
+    url: "https://www.getvetwise.com/pricing",
+  },
+  {
+    title:
+      "VetWise: after-hours answering for large-animal and mixed practices (read December 31, 2026)",
+    url: "https://www.getvetwise.com/large-animal",
+  },
+  {
+    title: "Smith.ai: pricing (read December 31, 2026)",
+    url: "https://smith.ai/pricing",
+  },
+  {
+    title: "My AI Front Desk: pricing (read December 31, 2026)",
+    url: "https://www.myaifrontdesk.com/pricing",
+  },
 ];
 
 export default function Body() {
   return (
     <>
       <Lead>
+        A veterinary answering service picks up your clinic&apos;s phone
+        after hours, in an emergency and when the front desk is busy. It
+        books the visit, takes a message, or sends the caller to an emergency
+        hospital or your on-call veterinarian.
+      </Lead>
+      <P>
         Walk into any small-animal clinic at 9 a.m. and listen: the phone is
         ringing, both lines. The person answering it is often a credentialed
         technician who should be in an exam room, and the caller who gives up
@@ -169,7 +212,7 @@ export default function Body() {
         the wrong setup can do real harm. We build the AI kind, so read this
         skeptically: here&apos;s what it should do, the one rule it must
         never break, and where humans stay irreplaceable.
-      </Lead>
+      </P>
 
       <KeyTakeaways
         items={[
@@ -225,6 +268,93 @@ export default function Body() {
           best AI answering service for veterinary clinics
         </Internal>
         .
+      </P>
+
+      <H2 id="emergency-services">
+        Veterinary emergency and after-hours answering services compared
+      </H2>
+      <P>
+        Choose a line staffed by veterinary technicians if your after-hours
+        callers ask clinical questions. Choose an AI receptionist or a general
+        bureau if the calls are bookings, refills and referrals to an emergency
+        hospital. The table shows what each service says on its own page.
+      </P>
+      <Table
+        caption="After-hours answering services for veterinary offices, read December 31, 2026"
+        head={[
+          "Service",
+          "Who answers after hours",
+          "What happens to an emergency call",
+          "Published price",
+        ]}
+        rows={[
+          [
+            "GuardianVets",
+            "U.S.-based credentialed veterinary technicians, nights and weekends. AI for routine calls while the clinic is open",
+            "The technician triages against your protocols, then books a next-day visit or escalates a true emergency",
+            "None on its page",
+          ],
+          [
+            "VetWise",
+            "Licensed veterinary technicians, 24/7, with a VetWise veterinarian on shift",
+            "Emergencies go to your ER partner or on-call veterinarian. Large-animal calls get coordination only: the details are relayed to your on-call vet",
+            "None. Scoped to each practice, no per-minute or per-call billing",
+          ],
+          [
+            "VetRec (AI)",
+            "An AI receptionist that books and takes messages when the clinic is closed",
+            "Urgent requests are routed to the right person by your clinic's protocols. Care decisions stay with your team",
+            "$299 a month for up to 500 interactions, $499 for up to 1,000, $0.65 each after that",
+          ],
+          [
+            "Ruby (general live bureau)",
+            "Live receptionists for businesses of all kinds",
+            "Not described for veterinary calls on its pricing page",
+            "$255 for 50 minutes, $405 for 100, $740 for 200, $1,770 for 500",
+          ],
+          [
+            "Smith.ai (general live bureau)",
+            "Live agents, sold as a virtual front desk for small businesses, 24/7",
+            "Not described for veterinary calls on its pricing page",
+            "$300 a month for 30 calls, then $11.50 a call",
+          ],
+          [
+            "AI Receptionist Now (ours, AI)",
+            "An AI receptionist, 24/7",
+            "Not described for veterinary calls on our pricing page. It follows the routing rules you set up",
+            "€99 a month for 1,000 minutes, €0.09 a minute after that",
+          ],
+        ]}
+      />
+      <P>
+        Source: the pages of{" "}
+        <Ext href="https://www.guardianvets.com/veterinary-after-hours-answering-service">
+          GuardianVets
+        </Ext>
+        , <Ext href="https://www.getvetwise.com/pricing">VetWise</Ext>,{" "}
+        <Ext href="https://vetrec.io/ai-receptionist">VetRec</Ext>,{" "}
+        <Ext href="https://www.ruby.com/pricing/">Ruby</Ext> and{" "}
+        <Ext href="https://smith.ai/pricing">Smith.ai</Ext>, and our own{" "}
+        <Internal href="/pricing">pricing page</Internal>, read on December
+        31, 2026. We did not place test calls to these services. The table
+        repeats what each page says.
+      </P>
+      <P>
+        Two things stand out. Only the two technician lines say they triage
+        the call. And of the three veterinary services here, only VetRec
+        publishes a price.
+      </P>
+      <P>
+        A general bureau can still cover a veterinary line if your doctors
+        write the script. Our{" "}
+        <Internal href="/blog/24-hour-answering-service#after-hours">
+          after-hours answering service guide
+        </Internal>{" "}
+        covers that setup, and its{" "}
+        <Internal href="/blog/24-hour-answering-service#emergency-escalation">
+          escalation section
+        </Internal>{" "}
+        covers the on-call ladder.
       </P>
 
       <H2 id="why-missed">Why vet clinics miss calls</H2>
