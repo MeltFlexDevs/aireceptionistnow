@@ -264,6 +264,9 @@ import FireplaceVisualizer, {
 import AwningVisualizer, {
   meta as awningVisualizerMeta,
 } from "./awning-visualizer";
+import MeshmixerAlternatives, {
+  meta as meshmixerAlternativesMeta,
+} from "./meshmixer-alternatives";
 import GymDesignSoftware, {
   meta as gymDesignSoftwareMeta,
 } from "./gym-design-software";
@@ -415,6 +418,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "fireplace-visualizer": "matus",
   "3mf-to-stl": "matus",
   "awning-visualizer": "matus",
+  "meshmixer-alternatives": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -585,6 +589,7 @@ export const allPosts: Post[] = [
   { ...fireplaceVisualizerMeta, Body: FireplaceVisualizer },
   { ...threeMfToStlMeta, Body: ThreeMfToStl },
   { ...awningVisualizerMeta, Body: AwningVisualizer },
+  { ...meshmixerAlternativesMeta, Body: MeshmixerAlternatives },
 ]
   .map((p) => ({
     ...p,
