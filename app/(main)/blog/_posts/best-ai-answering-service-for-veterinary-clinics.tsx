@@ -25,7 +25,7 @@ export const meta = {
   description:
     "Seven veterinary phone options ranked by what they can write into your PIMS, with every price and claim checked on the vendor's own page on November 3, 2026. Also covers the ezyVet write-back fee, emergency routing rules and a 15-minute test call.",
   date: "2026-11-03",
-  updated: "2026-12-08",
+  updated: "2026-12-31",
   readingTime: "17 min read",
   tag: "Guides",
   hero: "/blog/vet-ai-answering-cover-collage.webp",
@@ -46,10 +46,17 @@ export const meta = {
     "vetrec ai receptionist",
     "puppilot alternative",
     "vetpawer ava",
+    "best ai receptionist for veterinary clinics",
+    "guardianvets vs puppilot",
+    "dodo vs puppilot",
   ],
   sections: [
     { id: "short-answer", title: "The short answer" },
     { id: "the-ranking", title: "The ranking, in one table" },
+    {
+      id: "guardianvets-vs-puppilot",
+      title: "GuardianVets vs PupPilot vs Dodo",
+    },
     { id: "how-we-ranked", title: "How we ranked these, and who we are" },
     { id: "the-ladder", title: "The four rungs of booking a call" },
     { id: "the-gate", title: "What the PIMS vendors charge to write" },
@@ -96,7 +103,7 @@ export const meta = {
     {
       name: "GuardianVets",
       description:
-        "Not AI: U.S.-based credentialed veterinary technicians who perform teletriage nights and weekends. Best when the after-hours problem is clinical questions rather than bookings. No published price.",
+        "U.S.-based credentialed veterinary technicians who perform teletriage nights and weekends, with an AI receptionist for routine daytime calls. Best when the after-hours problem is clinical questions rather than bookings. No published price.",
       url: "https://www.guardianvets.com/",
     },
     {
@@ -135,10 +142,28 @@ export const meta = {
       q: "Is an AI answering service cheaper than hiring another receptionist?",
       a: "For phone coverage alone, yes, by a wide margin. The BLS put the median annual wage for veterinary assistants at $38,150 in May 2025, about $3,179 a month before benefits. At 600 interactions a month, VetRec's published pricing comes to $364. But a person at the desk also checks patients in, takes payments and calms a frightened owner, and no phone product does any of that. Most clinics are not short of daytime hands. They lose the lunch, after-hours and 9 a.m. overflow calls, and that narrower problem is the one these products solve.",
     },
+    {
+      q: "GuardianVets vs PupPilot: which is better for after-hours calls?",
+      a: "Choose GuardianVets if your after-hours callers ask whether a symptom can wait until morning. Its pages say a U.S.-based credentialed veterinary technician answers, triages against your protocols, then books a next-day visit or escalates a true emergency. Choose PupPilot if the calls are mostly bookings, refills and questions about hours. It is an AI that reads your schedule, writes the appointment into the PIMS during the call and routes an emergency to your on-call vet or emergency partner. Neither publishes a price. PupPilot starts with a free one-week trial and GuardianVets with a 20 minute demo. Read on the vendors' pages December 31, 2026. We did not test either service.",
+    },
+    {
+      q: "Dodo vs PupPilot: which AI receptionist is better for a vet clinic?",
+      a: "Both are AI receptionists that say they book into the practice management system, so the choice is mostly about clinic type and how you want to start. Dodo says more than 1,000 clinics use it, including CareVet's 200+ hospitals, and that 1 in 3 of the largest veterinary emergency clinics run on it. That fits groups and emergency hospitals. PupPilot names 14 practice systems, claims 130+, and starts every clinic with a free one-week trial with nothing to sign, which fits an independent practice. Neither publishes a price. Dodo says it bills monthly and that the quote sets out usage rates and any monthly minimum or cap. Read December 31, 2026.",
+    },
   ] satisfies FaqItem[],
 };
 
 const sources: Source[] = [
+  {
+    title:
+      "PupPilot: pricing page (two products, no published figures; read December 31, 2026)",
+    url: "https://www.puppilot.co/pricing",
+  },
+  {
+    title:
+      "GuardianVets: live after-hours triage page (read December 31, 2026)",
+    url: "https://www.guardianvets.com/veterinary-after-hours-answering-service",
+  },
   {
     title:
       "VetRec: AI Receptionist for veterinary clinics (plans, per-location calculator, named PIMS)",
@@ -242,6 +267,14 @@ export default function Body() {
   return (
     <>
       <Lead>
+        The best AI answering service for veterinary clinics is the one that
+        writes the appointment into your practice management system (PIMS),
+        not the one with the nicest voice. The best AI receptionist for
+        veterinary clinics with a published price is VetRec, at $299 a month
+        per location. For people on the line after hours, choose a veterinary
+        technician service such as VetWise or GuardianVets.
+      </Lead>
+      <P>
         Search for the best AI answering service for veterinary clinics and
         the results are almost all vendor pages, plus a couple of ranked lists
         written by companies selling one. This is another ranked list from a
@@ -251,7 +284,12 @@ export default function Body() {
         thing that matters. Every price and claim below was read on the
         vendor&apos;s own page on November 3, 2026. Where a vendor does not
         publish something, we say so rather than guess.
-      </Lead>
+      </P>
+      <P>
+        On December 31, 2026 we read the PupPilot, Dodo, VetPawer,
+        GuardianVets, VetWise and VetRec pages again. What changed is noted
+        with that date in each section.
+      </P>
 
       <KeyTakeaways
         items={[
@@ -310,7 +348,8 @@ export default function Body() {
         </LI>
         <LI>
           <Strong>GuardianVets</Strong>{" "}if the after-hours calls you lose are
-          clinical questions. It is credentialed technicians, not AI.
+          clinical questions. After hours it is credentialed technicians, not
+          AI.
         </LI>
         <LI>
           <Strong>A general AI receptionist</Strong>{" "}if you only need the
@@ -396,6 +435,100 @@ export default function Body() {
         schedule or tells you that someone called wanting one.
       </Callout>
 
+      <H2 id="guardianvets-vs-puppilot">GuardianVets vs PupPilot vs Dodo</H2>
+      <P>
+        Choose GuardianVets if your after-hours callers ask clinical
+        questions, because a credentialed veterinary technician answers.
+        Choose PupPilot or Dodo if the calls are bookings, refills and
+        questions about hours. PupPilot fits an independent practice that
+        wants a free trial. Dodo fits groups and emergency hospitals.
+      </P>
+      <Table
+        caption="GuardianVets vs PupPilot vs Dodo, as each vendor describes itself (read December 31, 2026)"
+        head={["", "GuardianVets", "PupPilot", "Dodo"]}
+        rows={[
+          [
+            "Who answers after hours",
+            "U.S.-based credentialed veterinary technicians with at least 3 to 5 years of clinical experience",
+            "AI",
+            "AI",
+          ],
+          [
+            "Daytime calls",
+            "An AI receptionist it calls Sarah. It brings in a live technician when a caller needs clinical guidance",
+            "The same AI, for overflow and when the desk is busy",
+            "The same AI. It says it picks up every call 24/7",
+          ],
+          [
+            "An emergency call",
+            "The technician triages against your protocols, then books a next-day visit or escalates a true emergency",
+            "Escalated to your on-call team or handed to your emergency referral partner, by your protocol",
+            "Detects the emergency, gives ER information and alerts your on-call team",
+          ],
+          [
+            "Booking",
+            "Says appointments and triage notes sync with your PIMS. No system is named on the two pages we read",
+            "Reads availability and writes the booking during the call. 14 systems named, 130+ claimed",
+            "Books into the practice system by species, visit type and provider availability",
+          ],
+          [
+            "Scale it claims",
+            "Over 2.5 million after-hours cases triaged",
+            "No clinic count on the pages we read",
+            "1,000+ clinics, including CareVet's 200+ hospitals",
+          ],
+          [
+            "Published price",
+            "None. The dollar figures on its page are a revenue calculator",
+            "None. Plans are sized to your clinic",
+            "None. It bills monthly, and the quote sets usage rates and any monthly minimum or cap",
+          ],
+          [
+            "How you start",
+            "A 20 minute demo",
+            "A config call, then a free one-week trial with nothing to sign",
+            "An initial call, then an onboarding cohort and team training",
+          ],
+        ]}
+      />
+      <P>
+        Source: the{" "}
+        <Ext href="https://www.guardianvets.com/">GuardianVets home page</Ext>
+        {" "}and its{" "}
+        <Ext href="https://www.guardianvets.com/veterinary-after-hours-answering-service">
+          after-hours page
+        </Ext>
+        , the PupPilot{" "}
+        <Ext href="https://www.puppilot.co/veterinary-answering-service">
+          answering service page
+        </Ext>
+        {" "}and{" "}
+        <Ext href="https://www.puppilot.co/pricing">pricing page</Ext>, and
+        the <Ext href="https://dodo.ai/vet">Dodo veterinary page</Ext>, read
+        on December 31, 2026. We did not place test calls or run a trial. The
+        table repeats what each vendor says.
+      </P>
+      <P>
+        The real split in GuardianVets vs PupPilot is who may answer a
+        clinical question. A technician can triage. PupPilot&apos;s pricing
+        page says clinical judgment stays with your team, and Dodo&apos;s page
+        says clinical decisions stay with the care team.
+      </P>
+      <P>
+        Dodo vs PupPilot is closer, because both are AI that books into the
+        practice system. Ask both for a quote at your call volume, and ask
+        which of your systems they write to. More technician lines are
+        compared in our{" "}
+        <Internal href="/blog/veterinary-answering-service#emergency-services">
+          veterinary emergency answering service table
+        </Internal>
+        , and general after-hours setup is in the{" "}
+        <Internal href="/blog/24-hour-answering-service#after-hours">
+          after-hours answering service guide
+        </Internal>
+        .
+      </P>
+
       <H2 id="how-we-ranked">How we ranked these, and who we are</H2>
       <P>
         Most rankings for this query give no method, so here is ours.
@@ -423,7 +556,7 @@ export default function Body() {
         <LI>
           <Strong>We disclose our own position.</Strong>{" "}We sell a general AI
           receptionist. It books into Google Calendar, Outlook or Cal.com, not
-          into a PIMS. That is why it is sixth. If you need PIMS write-back,
+          into a PIMS. That is why it is seventh. If you need PIMS write-back,
           the four AI products above ours are better choices.
         </LI>
       </OL>
@@ -666,6 +799,17 @@ export default function Body() {
             Every clinic starts with a free one-week trial
           </Ext>{" "}
           with nothing to sign, which is the lowest-risk start on this list.
+          On December 31, 2026 PupPilot also had a{" "}
+          <Ext href="https://www.puppilot.co/pricing">pricing page</Ext>. It
+          lists two products, an AI front office on your current phones and a
+          full phone system, and says plans are sized to your clinic. It shows
+          no figures.
+        </LI>
+        <LI>
+          <Strong>Opt-outs:</Strong>{" "}PupPilot publishes one number most
+          vendors hide. In five weekdays at one general practice, 4.3% of
+          nearly 2,000 interactions ended with the caller opting out of the
+          AI.
         </LI>
       </UL>
       <Figure
@@ -685,7 +829,9 @@ export default function Body() {
           <Ext href="https://www.vetpawer.com/">
             985+ veterinary hospitals and 300K+ appointments monthly
           </Ext>
-          . That is the largest deployment claim from any AI vendor here.
+          . It was the largest deployment claim here on November 3. On
+          December 31, 2026 the page showed the same figures, and Dodo now
+          claims 1,000+ clinics.
         </LI>
         <LI>
           <Strong>PIMS:</Strong>{" "}books &quot;directly into your PIMS&quot;
@@ -711,7 +857,8 @@ export default function Body() {
             1 in 3 of the largest veterinary emergency clinics
           </Ext>{" "}
           run on Dodo, and 14k+ appointments booked in four months for a
-          single group.
+          single group. On December 31, 2026 the page also said Dodo is
+          trusted by 1,000+ clinics, including CareVet&apos;s 200+ hospitals.
         </LI>
         <LI>
           <Strong>PIMS:</Strong>{" "}&quot;Reads and writes directly to your
@@ -726,7 +873,9 @@ export default function Body() {
           details.
         </LI>
         <LI>
-          <Strong>Price:</Strong>{" "}not published.
+          <Strong>Price:</Strong>{" "}not published. Its page says Dodo bills
+          monthly and that the quote sets out usage rates and any monthly
+          minimum or cap before you sign.
         </LI>
       </UL>
       <Figure
@@ -769,6 +918,13 @@ export default function Body() {
           <Strong>Price:</Strong>{" "}not published. You are paying for a
           credentialed person&apos;s time on every call, so expect more than
           any AI plan.
+        </LI>
+        <LI>
+          <Strong>New on December 31, 2026:</Strong>{" "}GuardianVets now also
+          sells an AI receptionist for daytime calls, which it calls Sarah. Its
+          page says Sarah books visits in your PIMS and brings in a live
+          technician when a caller needs clinical guidance. After hours, the
+          technicians still answer.
         </LI>
       </UL>
 
