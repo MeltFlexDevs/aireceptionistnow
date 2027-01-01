@@ -662,7 +662,8 @@ export default function Body() {
         <Internal href="/blog/best-lighting-design-software">
           lighting design software
         </Internal>{" "}
-        test.
+        test. To show a painted wall before the artist starts, follow our{" "}
+        <Internal href="/blog/mural-mockup">mural mockup</Internal> steps.
       </P>
 
       <FAQList items={meta.faqs} />
