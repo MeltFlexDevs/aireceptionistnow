@@ -268,6 +268,7 @@ import MeshmixerAlternatives, {
   meta as meshmixerAlternativesMeta,
 } from "./meshmixer-alternatives";
 import MuralMockup, { meta as muralMockupMeta } from "./mural-mockup";
+import ExplodedView, { meta as explodedViewMeta } from "./exploded-view";
 import GymDesignSoftware, {
   meta as gymDesignSoftwareMeta,
 } from "./gym-design-software";
@@ -421,6 +422,7 @@ const postAuthors: Record<string, AuthorKey> = {
   "awning-visualizer": "matus",
   "meshmixer-alternatives": "matus",
   "mural-mockup": "matus",
+  "exploded-view": "matus",
   "sldprt-to-stl": "matus",
   "interior-rendering-cost": "matus",
   "dxf-viewer": "matus",
@@ -593,6 +595,7 @@ export const allPosts: Post[] = [
   { ...awningVisualizerMeta, Body: AwningVisualizer },
   { ...meshmixerAlternativesMeta, Body: MeshmixerAlternatives },
   { ...muralMockupMeta, Body: MuralMockup },
+  { ...explodedViewMeta, Body: ExplodedView },
 ]
   .map((p) => ({
     ...p,

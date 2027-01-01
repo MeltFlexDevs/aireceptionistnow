@@ -512,6 +512,8 @@ export default function Body() {
         If you build a bill of materials from customer files, names matter.
         Made Good Designs was clearly better on this one. We did not run the
         assembly in Innerscene.
+        To turn such a file into a numbered drawing, see our{" "}
+        <Internal href="/blog/exploded-view">exploded view comparison</Internal>.
       </P>
       <Figure
         src="/blog/stepv-cylinder.webp"
