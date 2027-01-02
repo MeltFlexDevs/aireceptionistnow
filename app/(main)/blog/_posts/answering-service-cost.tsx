@@ -22,9 +22,9 @@ export const meta = {
   slug: "answering-service-cost",
   title: "How Much Does an Answering Service Cost? 12 Services Compared",
   description:
-    "We read 12 answering services' published rate cards: live plans run $149-$395 for 100 minutes, AI plans from about $20/mo. Fees, rounding, and the math.",
+    "12 answering services' rate cards, read January 2, 2027: live plans cost $159 to $405 for 100 minutes, AI plans from about $20. Fees and monthly bills.",
   date: "2026-07-25",
-  updated: "2026-10-04",
+  updated: "2027-01-02",
   readingTime: "13 min read",
   tag: "Guides",
   hero: "/blog/answering-service-cost-hero.webp",
@@ -43,10 +43,15 @@ export const meta = {
     "AI answering service cost",
     "answering service pricing comparison",
     "live answering service pricing",
+    "answering service cost per month",
+    "moneypenny answering service pricing",
+    "after hours answering service cost",
   ],
   sections: [
     { id: "short-answer", title: "The short answer" },
     { id: "price-comparison", title: "12 services' published prices" },
+    { id: "cost-per-month", title: "Cost per month at 50 to 200 calls" },
+    { id: "moneypenny-pricing", title: "Moneypenny pricing compared" },
     { id: "pricing-models", title: "The pricing models, explained" },
     { id: "hidden-fees", title: "Hidden fees to watch for" },
     { id: "live-vs-ai", title: "Live vs AI, at three volumes" },
@@ -58,19 +63,19 @@ export const meta = {
   faqs: [
     {
       q: "How much does an answering service cost per month?",
-      a: "Based on the rate cards seven US live answering services publish (checked October 2026), a live service costs $149 to $395 a month for 100 minutes of calls and $600 to $1,725 for 500 minutes - about $1.20 to $5 per minute depending on plan size. AI answering services list plans from about $20 to $300 a month, usually as minute or caller bundles with no after-hours premium. The biggest variable in either case is your monthly call volume, so estimate that before comparing quotes.",
+      a: "Seven US live answering services publish prices of $159 to $405 a month for 100 minutes and $609 to $1,770 for 500 minutes (read January 2, 2027; Signius sells 125 minutes for $170). AI answering services list plans from about $20 to $300 a month for small call volumes. At 50 three-minute calls a month, the live bill comes to about $201 to $740 and the AI bill to about $49 to $125. Your call volume moves the price more than anything else, so estimate it first.",
     },
     {
       q: "How much does an answering service cost per call?",
-      a: "On per-minute live plans, a typical 3-minute call works out to roughly $3.60 to $15, since published plans cost $1.20 to $5 a minute. Per-call pricing depends on who answers: Smith.ai's human-first receptionists cost $10 a call on the entry plan ($300 for 30 calls) with $8.50 to $11.50 per extra call, while per-call AI plans from Moneypenny and Smith.ai run about $1.90 to $3 a call. AI services sold as minute bundles often land under $1 per call at realistic volumes.",
+      a: "On per-minute live plans of 50 to 500 minutes, a 3-minute call works out to roughly $3.65 to $15.30. Smith.ai's human-first receptionists cost $10 a call on the entry plan ($300 for 30 calls), with $8.50 to $11.50 per extra call. Per-call AI plans from Moneypenny and Smith.ai run about $1.55 to $3 a call. AI services sold as minute bundles often land under $1 per call at realistic volumes.",
     },
     {
       q: "Are AI answering services cheaper than live ones?",
-      a: "At almost any volume, yes, and the gap widens as volume grows. At around 200 three-minute calls a month, published live per-minute plans come to roughly $720 to $1,725, while published AI plans handle the same calls for about $100 to $420. The reason is structural: a live service pays an operator for every minute, while software answers additional calls at near-zero marginal cost.",
+      a: "In our comparison, yes, and the gap widens as volume grows. At 200 three-minute calls a month, six live per-minute services come to roughly $749 to $1,656, and Ruby publishes no price at that volume. The AI plans handle the same calls for about $105 to $422. A live service pays an operator for every minute, while software answers extra calls at a much lower cost.",
     },
     {
       q: "What hidden fees do answering services charge?",
-      a: "The ones vendors actually state in writing: setup fees (AMBS Call Center charges $85; Nexa charges an unpublished amount), call-patching fees ($0.06 to $0.10 a minute at AMBS and Specialty Answering Service), holiday fees (Nexa, on eight named holidays), per-call add-ons such as booking ($1.50 a call at Smith.ai), and billing rules that round each call up to 30 seconds or a whole minute or add wrap-up time. Always ask for the all-in monthly cost at your real volume.",
+      a: "The ones vendors state in writing: setup fees (AMBS Call Center charges $85; Nexa charges an amount it does not publish), call-patching fees ($0.06 to $0.10 a minute at AMBS and Specialty Answering Service), holiday fees (Nexa, on eight named holidays), account extras ($25 a month per subaccount at Moneypenny since January 1, 2027), and per-call add-ons such as booking ($1.50 a call at Smith.ai). Billing rules also add cost when they round each call up or count wrap-up time. Ask for the full monthly cost at your real volume.",
     },
     {
       q: "Is an answering service worth it for a small business?",
@@ -78,11 +83,15 @@ export const meta = {
     },
     {
       q: "What is the cheapest way to answer business calls?",
-      a: "Voicemail is free but converts terribly - a large share of callers hang up rather than leave a message and simply call the next business. Among real coverage options, entry-level AI plans are the cheapest: Smith.ai has a free AI tier for 25 calls a month, AMBS Call Center an AI tier from $19, and Rosie $49 for 250 minutes. A cheap live plan with a tiny minute bundle is often the most expensive option once overage kicks in.",
+      a: "Voicemail is free, but many callers hang up and call the next business. Among real coverage options, entry-level AI plans are the cheapest: AMBS Call Center has an AI tier from $19 a month plus $0.79 a minute, Rosie costs $49 for 250 minutes, and Smith.ai's AI plan is $50 for 25 calls. A cheap live plan with a tiny minute bundle can become an expensive option once overage starts.",
+    },
+    {
+      q: "How much does an after hours answering service cost?",
+      a: "Usually the same as daytime answering. PATLive, Moneypenny, Ruby and Smith.ai say nights cost no extra, and Specialty Answering Service lists no weekend or holiday fee. So a small after-hours line of 20 three-minute calls a month costs about $122 to $197 with six of the live services here, and about $49 to $105 with an AI service. Check the terms for holidays: Nexa lists a fee on eight of them.",
     },
     {
       q: "Which answering service is the cheapest?",
-      a: "Among live services that publish prices, AMBS Call Center has the lowest 100-minute plan ($149, plus an $85 setup fee) and the lowest effective rate at 500 minutes ($1.20 a minute). Specialty Answering Service is close behind at $159 for 100 minutes, with per-second billing and no setup fee. For AI, the cheapest entry tiers are Smith.ai's free 25-call plan and AMBS's $19 tier; at a few hundred minutes a month, bundles such as Rosie's $149 for 1,000 minutes or our 99 euros for 1,000 minutes cost far less per minute than any live plan.",
+      a: "Among live services that publish prices, AMBS Call Center and Specialty Answering Service tie at $159 for 100 minutes, but AMBS adds an $85 setup fee. On the full bill, Signius is lowest at 50, 100 and 200 three-minute calls a month ($201, $374 and $749), just ahead of AMBS and Specialty. For AI, the lowest monthly fee is the $19 AMBS tier. At a few hundred minutes a month, bundles such as Rosie's $149 for 1,000 minutes or our 99 euros for 1,000 minutes cost far less per minute than the live plans here.",
     },
   ] satisfies FaqItem[],
 };
@@ -160,43 +169,63 @@ const sources: Source[] = [
     title: "Nexa: terms and conditions (whole-minute rounding, set-up and holiday fees)",
     url: "https://www.nexa.com/legal/terms-conditions/",
   },
+  {
+    title: "PATLive: FAQ on billing increments and after-hours calls (read January 2, 2027)",
+    url: "https://www.patlive.com/faqs/",
+  },
+  {
+    title: "Nexa: plan sizes, no prices shown (read January 2, 2027)",
+    url: "https://www.nexa.com/plans/",
+  },
+  {
+    title: "European Central Bank: euro reference rate, 1.0585 US dollars on December 31, 2026",
+    url: "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  },
 ];
 
 export default function Body() {
   return (
     <>
       <Lead>
-        Full disclosure up front: we sell the AI kind of answering service, so
-        we have an obvious rooting interest in how this comparison ends. What
-        we can offer instead of neutrality is specificity - the published
-        rate cards of 12 answering services, read on their own pricing pages
-        on October 4, 2026, the fee structures that decide what you actually
-        pay, and the charges that turn a $150 quote into a much larger
-        invoice. Use the numbers against any provider, including us.
+        Answering service cost in 2027 runs from $159 to $405 a month for 100
+        minutes of live answering, and from about $20 a month for an AI
+        service. At 50 three-minute calls a month, expect a bill of about $201
+        to $740 for live operators or $49 to $125 for AI.
       </Lead>
+      <P>
+        Full disclosure: we sell the AI kind, so we have an interest in how
+        this comparison ends. What we can offer is specific numbers. We read
+        the published rate cards of 12 answering services, ours included, on
+        January 2, 2027. Use the figures against any provider, including us.
+      </P>
 
       <KeyTakeaways
         items={[
           <>
-            Published live plans cost <Strong>$149 to $395 for 100
-            minutes</Strong> and <Strong>$600 to $1,725 for 500</Strong> -
-            the priciest 100-minute plan is 2.65 times the cheapest.
+            Published live plans cost <Strong>$159 to $405 for 100
+            minutes</Strong>{" "}and <Strong>$609 to $1,770 for 500</Strong>. The
+            priciest 100-minute plan is about 2.5 times the cheapest.
           </>,
           <>
             AI answering services list plans from{" "}
             <Strong>about $20 to $300 a month</Strong>; per-call pricing runs{" "}
-            <Strong>$1.90 to $3 a call for AI</Strong> and $8.50 to $11.50 for
+            <Strong>$1.55 to $3 a call for AI</Strong>{" "}and $8.50 to $11.50 for
             human receptionists.
           </>,
           <>
+            <Strong>Prices moved in three months.</Strong>{" "}AMBS, Moneypenny,
+            Ruby, Smith.ai and Goodcall all changed their rate cards after our
+            October 2026 check.
+          </>,
+          <>
             The quote is not the bill. <Strong>Rounding, wrap-up time,
-            setup and patching fees</Strong> sit in the terms, not on the
+            setup and patching fees</Strong>{" "}sit in the terms, not on the
             pricing page - one vendor&apos;s own example bills a 62-second
             call as 90 seconds.
           </>,
           <>
             Judge any service against the revenue in your missed calls, not
-            against zero - <Strong>one recovered job a month</Strong> usually
+            against zero - <Strong>one recovered job a month</Strong>{" "}usually
             pays for the whole thing.
           </>,
         ]}
@@ -205,18 +234,23 @@ export default function Body() {
       <H2 id="short-answer">The short answer</H2>
       <P>
         <Strong>
-          A live answering service costs $149 to $395 a month for 100 minutes
-          of calls and $600 to $1,725 for 500 minutes, based on the rate cards
-          seven US services publish - about $1.20 to $5 per minute, with the
-          smallest plans costing the most per minute. AI answering services
-          list plans from about $20 to $300 a month, and per-call plans run
-          $1.90 to $3 a call for AI and $8.50 to $11.50 for human
+          A live answering service costs $159 to $405 a month for 100 minutes
+          of calls and $609 to $1,770 for 500 minutes, based on the rate cards
+          seven US services publish. That is about $1.22 to $5.10 per minute,
+          and the smallest plans cost the most per minute. Most small
+          AI plans cost about $20 to $300 a month, and per-call
+          plans run $1.55 to $3 a call for AI and $8.50 to $11.50 for human
           receptionists.
-        </Strong>{" "}
+        </Strong>
+      </P>
+      <P>
         Where you land inside those ranges depends almost entirely on call
         volume, and secondarily on hours of coverage and how much each call
         involves (message-taking is cheap; intake questions and live transfers
-        cost more). For reference against a real number, our own AI plans
+        cost more).
+      </P>
+      <P>
+        For reference against a real number, our own AI plans
         start at{" "}
         <Internal href="/pricing">€99/month for ~1,000 minutes</Internal>. The
         rest of this guide is the rate cards behind those ranges and how they
@@ -228,15 +262,15 @@ export default function Body() {
         Answering service pricing comparison: 12 services&apos; published rates
       </H2>
       <P>
-        Every number below was read on the vendor&apos;s own pricing page on
-        October 4, 2026. We left out anyone who only offers a quote form,
+        Every price below was read on the vendor&apos;s own pricing page on
+        January 2, 2027. We left out anyone who only offers a quote form,
         rather than repeat third-party figures. We compete with all of these
         companies; the links go straight to their pages, and prices change, so
         check before you buy.
       </P>
       <H3>Live answering services (per minute)</H3>
       <Table
-        caption="Live answering service plans as published, checked October 4, 2026"
+        caption="Live answering service plans as published, checked January 2, 2027"
         head={[
           "Service",
           "100-minute plan",
@@ -248,9 +282,9 @@ export default function Body() {
         rows={[
           [
             <Ext key="ambs" href="https://www.ambscallcenter.com/answering-service-pricing" nofollow>AMBS Call Center</Ext>,
-            "$149 ($1.49/min)",
-            "$600 ($1.20/min)",
-            "$1.29 / $1.22",
+            "$159 ($1.59/min)",
+            "$609 ($1.22/min)",
+            "$1.60 / $1.50",
             "30 seconds, rounded up",
             "$85",
           ],
@@ -282,9 +316,9 @@ export default function Body() {
             <Ext key="mp" href="https://www.moneypenny.com/us/pricing/" nofollow>Moneypenny US</Ext>,
             "$265 ($2.65/min)",
             "$985 ($1.97/min)",
-            "$2.12 / $1.67",
+            "$2.65 / $2.09",
             "30 seconds, after adding wrap-up time (per its terms)",
-            "None listed",
+            "None",
           ],
           [
             <Ext key="abby" href="https://www.abby.com/pricing" nofollow>Abby Connect</Ext>,
@@ -296,8 +330,8 @@ export default function Body() {
           ],
           [
             <Ext key="ruby" href="https://www.ruby.com/plans-and-pricing/" nofollow>Ruby</Ext>,
-            "$395 ($3.95/min)",
-            "$1,725 ($3.45/min)",
+            "$405 ($4.05/min)",
+            "$1,770 ($3.54/min)",
             "Not published",
             "Not published",
             "None",
@@ -305,17 +339,32 @@ export default function Body() {
         ]}
       />
       <P>
+        Source: the pricing page of each service, linked in the table, plus
+        PATLive&apos;s FAQ and Moneypenny&apos;s terms for the billing
+        increment. Two overage rates mean the 100-minute and the 500-minute
+        plan.
+      </P>
+      <P>
         Three things the table shows that a range can&apos;t. First, the
-        spread is real: the priciest 100-minute plan costs 2.65 times the
+        spread is real: the priciest 100-minute plan costs about 2.5 times the
         cheapest. They are not identical products - the receptionist brands
         sell a more polished front-desk experience - but anyone buying
-        message-taking should know the lower number exists. Second, small
-        plans are the expensive ones per minute: Ruby&apos;s $250 starter
-        buys 50 minutes, which is $5.00 a minute. Third, the increment column
+        message-taking should know the lower number exists.
+      </P>
+      <P>
+        Second, small
+        plans are the expensive ones per minute: Ruby&apos;s $255 starter
+        buys 50 minutes, which is $5.10 a minute.
+      </P>
+      <P>
+        Third, the increment column
         changes the bill as much as the rate. A 70-second call is billed as 70
         seconds by the second, 90 seconds at 30-second rounding and 120 at
         whole-minute rounding; across hundreds of short calls that is a
-        different invoice. We go through who bills what, from the vendors&apos;
+        different invoice.
+      </P>
+      <P>
+        We go through who bills what, from the vendors&apos;
         own terms, in our{" "}
         <Internal href="/blog/medical-answering-service-pricing#billable-time">
           breakdown of billable minutes and increments
@@ -329,7 +378,7 @@ export default function Body() {
       </P>
       <H3>Per-call and AI answering services</H3>
       <Table
-        caption="Per-call and AI answering plans as published, checked October 4, 2026"
+        caption="Per-call and AI answering plans as published, checked January 2, 2027"
         head={["Service", "Billing unit", "Entry plan", "Next plan", "Beyond the plan"]}
         rows={[
           [
@@ -342,16 +391,16 @@ export default function Body() {
           [
             <Ext key="sma" href="https://smith.ai/pricing/ai-receptionist" nofollow>Smith.ai AI Receptionist</Ext>,
             "Per call",
-            "Free for 25 calls",
+            "$50 for 25 calls",
             "$150 for 75 calls",
-            "$3.00 per call on the free plan",
+            "$3.00 / $2.50 per call",
           ],
           [
             <Ext key="mpa" href="https://www.moneypenny.com/us/pricing/" nofollow>Moneypenny US AI</Ext>,
             "Per call",
-            "$69 for 25 calls",
             "$99 for 50 calls",
-            "$2.49 down to $1.89 per call",
+            "$199 for 100 calls",
+            "$2.39 down to $1.69 per call",
           ],
           [
             <Ext key="ambsai" href="https://www.ambscallcenter.com/answering-service-pricing" nofollow>AMBS Call Center AI</Ext>,
@@ -371,15 +420,15 @@ export default function Body() {
             <Ext key="gc" href="https://www.goodcall.com/pricing" nofollow>Goodcall</Ext>,
             "Per agent, capped unique callers",
             "$79 for 100 callers",
-            "$129 for 250 callers",
-            "$0.50 per extra caller; minutes unlimited",
+            "$129 for 500 callers",
+            "$0.79 / $0.26 per extra caller; minutes unlimited",
           ],
           [
             <Ext key="mafd" href="https://www.myaifrontdesk.com/pricing" nofollow>My AI Front Desk</Ext>,
             "Minute bundle",
             "$99 for 200 voice minutes",
             "Custom",
-            "About $0.25 per minute",
+            "$0.25 per minute",
           ],
           [
             <Internal key="us" href="/pricing">AI Receptionist Now (us)</Internal>,
@@ -391,23 +440,130 @@ export default function Body() {
         ]}
       />
       <P>
+        Source: the pricing page of each service, linked in the table.
+      </P>
+      <P>
         The per-minute gap between the two tables is the whole story of this
-        market. The cheapest live minute above costs $1.20; AI bundles work
-        out to roughly 10 to 50 cents a minute (Rosie&apos;s $149 for 1,000
+        market. The cheapest live minute above costs $1.22; AI minute bundles
+        work out to roughly 10 to 50 cents a minute (Rosie&apos;s $149 for 1,000
         minutes is about 15 cents, a $99 plan with 200 minutes is about 50).
-        Per-call AI pricing sits in between, at roughly $1.90 to $3 a call,
+      </P>
+      <P>
+        Per-call AI pricing sits in between, at roughly $1.55 to $3 a call,
         and suits short calls badly or well depending on your mix. Two
         caveats in fairness to the live side: a human operator is a different
         product, and per-call human pricing like Smith.ai&apos;s is built for
         long intake conversations, not 70-second messages.
       </P>
       <Callout>
-        Not in the tables: AnswerConnect, AnswerForce and Nexa show a quote
-        form or plan sizes without a US price list, so any figure you see for
-        them comes from a third party. We bill in euros, and a euro has been
-        worth a little more than a dollar, so our €99 lands somewhat above
-        $100 on a US card.
+        Not in the tables: AnswerConnect, AnswerForce and Nexa. We found no US
+        price on their sites on January 2, 2027; Nexa shows plan sizes of 100,
+        300 and 500 minutes without a price. We bill in euros before VAT, and
+        €99 was about $105 at the European Central Bank rate of December 31,
+        2026.
       </Callout>
+      <H3>Answering service prices that changed since October 2026</H3>
+      <P>
+        We read the same pages on October 4, 2026. Five of the other 11
+        companies have changed a price or a plan since then. Most changes make
+        the service more expensive, so an old quote or an old comparison page
+        can be wrong.
+      </P>
+      <Table
+        caption="Rate card changes between our two checks"
+        head={["Service", "What changed", "October 4, 2026", "January 2, 2027"]}
+        rows={[
+          ["AMBS Call Center", "100 live minutes", "$149, then $1.29/min", "$159, then $1.60/min"],
+          ["AMBS Call Center", "500 live minutes", "$600, then $1.22/min", "$609, then $1.50/min"],
+          ["Moneypenny US", "Overage, 100-minute plan", "$2.12/min", "$2.65/min"],
+          ["Moneypenny US", "Smallest AI plan", "$69 for 25 calls", "$99 for 50 calls"],
+          ["Ruby", "100 live minutes", "$395", "$405"],
+          ["Ruby", "500 live minutes", "$1,725", "$1,770"],
+          ["Smith.ai AI Receptionist", "25 calls", "Free", "$50"],
+          ["Goodcall", "$129 plan", "250 callers", "500 callers"],
+          ["Goodcall", "Extra caller, $79 plan", "$0.50", "$0.79"],
+        ]}
+      />
+      <P>
+        Source: our own readings of the vendors&apos; pricing pages on the two
+        dates shown.
+      </P>
+
+      <H2 id="cost-per-month">
+        Answering service cost per month at 50, 100 and 200 calls
+      </H2>
+      <P>
+        At 50 calls a month, the cheapest live bill is $201 (Signius) and the
+        cheapest AI bill is $49 (Rosie). At 200 calls, the same two services
+        cost $749 and $149. The lowest plan price is not always the lowest
+        bill, because overage counts too.
+      </P>
+      <Table
+        caption="Monthly bill for 3-minute calls, calculated from the January 2, 2027 rate cards"
+        head={["Service", "Who answers", "50 calls (150 min)", "100 calls (300 min)", "200 calls (600 min)"]}
+        rows={[
+          ["Signius", "Live", "$201", "$374", "$749"],
+          ["Specialty Answering Service", "Live", "$231", "$384", "$783"],
+          ["AMBS Call Center", "Live", "$239", "$417", "$759"],
+          ["PATLive", "Live", "$294", "$479", "$938"],
+          ["Moneypenny US", "Live", "$398", "$675", "$1,194"],
+          ["Abby Connect", "Live", "$492", "$899", "$1,656"],
+          ["Smith.ai (human-first)", "Live", "$530", "$915", "$1,965"],
+          ["Ruby", "Live", "$740", "$1,770", "No price published"],
+          ["Rosie", "AI", "$49", "$149", "$149"],
+          ["Goodcall", "AI", "$79", "$79", "$129"],
+          ["Moneypenny US AI", "AI", "$99", "$199", "$418"],
+          ["My AI Front Desk", "AI", "$99", "$124", "$199"],
+          ["AI Receptionist Now (us)", "AI", "€99 (about $105)", "€99 (about $105)", "€99 (about $105)"],
+          ["AMBS Call Center AI", "AI", "$114", "$223", "$422"],
+          ["Smith.ai AI Receptionist", "AI", "$125", "$213", "$385"],
+        ]}
+      />
+      <P>
+        Source: our math from the two price tables and the larger plans on the
+        same pages. For each service we took the cheapest mix of plan and
+        overage. Ruby publishes no overage rate, so we moved up to its next
+        plan.
+      </P>
+      <P>
+        The bills leave out setup fees, taxes, add-ons, wrap-up time and
+        rounding. Goodcall&apos;s figures assume every call comes from a
+        different person. Signius does not publish its billing increment, so
+        ask about it before you rely on its low totals.
+      </P>
+
+      <H2 id="moneypenny-pricing">
+        Moneypenny answering service pricing vs AMBS, PATLive and Ruby
+      </H2>
+      <P>
+        Moneypenny US costs $165 to $985 a month for live receptionists and
+        $99 to $775 for its AI receptionist. Choose AMBS or PATLive if the
+        lower bill matters most. Choose Moneypenny if you want bilingual
+        answering, warm transfers and no setup fee included for less than Ruby
+        charges.
+      </P>
+      <Table
+        caption="Live answering plans by bundle size, checked January 2, 2027"
+        head={["Minutes a month", "Moneypenny US", "AMBS Call Center", "PATLive", "Ruby"]}
+        rows={[
+          ["50", "$165", "No plan", "$99", "$255"],
+          ["100", "$265", "$159", "$189", "$405"],
+          ["200 to 250", "$555 for 250", "$339 for 250", "$349 for 200", "$740 for 200"],
+          ["500", "$985", "$609", "$759", "$1,770"],
+          ["Overage per minute", "$2.85 to $2.09", "$1.60 to $1.50", "$2.29 to $1.79", "Not published"],
+          ["Setup fee", "None", "$85", "Not published", "None"],
+        ]}
+      />
+      <P>
+        Source: the four vendors&apos; pricing pages. The overage row covers
+        the plans shown.
+      </P>
+      <P>
+        Moneypenny&apos;s AI plans are billed by the call: $99 for 50, $199
+        for 100, $435 for 250 and $775 for 500. Two details are easy to miss.
+        Spam and silent calls count toward live minutes, and since January 1,
+        2027 each subaccount costs $25 a month and each extra line $5.
+      </P>
 
       <H2 id="pricing-models">Answering service pricing models, explained</H2>
       <P>
@@ -419,9 +575,12 @@ export default function Body() {
       <P>
         The classic live-operator model: you pay for every minute an operator
         spends on your calls. Bundled plans work out to{" "}
-        <Strong>$1.20 to $5 a minute</Strong> depending on size, and
+        <Strong>$1.22 to $5.10 a minute</Strong>{" "}depending on size, and
         pay-as-you-go tiers charge a $44 to $49 base plus $1.35 to $2.99 a
-        minute (Specialty, Signius, PATLive). It looks affordable at low volume
+        minute (Specialty, Signius, PATLive).
+      </P>
+      <P>
+        It looks affordable at low volume
         and gets punishing fast - a modest 200 three-minute calls is 600
         billable minutes. Watch the rounding: Specialty bills by the second,
         PATLive bills the first minute then 6-second steps, AMBS and
@@ -431,9 +590,12 @@ export default function Body() {
       <H3>Per-call</H3>
       <P>
         A fee per answered call. For human receptionists the published
-        example is Smith.ai at <Strong>$10 a call</Strong> on its entry plan,
+        example is Smith.ai at <Strong>$10 a call</Strong>{" "}on its entry plan,
         with $8.50 to $11.50 per extra call; per-call AI plans run{" "}
-        <Strong>about $1.90 to $3 a call</Strong>. It&apos;s the easiest
+        <Strong>about $1.55 to $3 a call</Strong>.
+      </P>
+      <P>
+        It&apos;s the easiest
         model to forecast, but ask two questions: do spam calls and wrong
         numbers count as billable (Smith.ai says not, if caller ID is passed),
         and which add-ons - booking, recording, a Spanish line - are charged
@@ -443,7 +605,7 @@ export default function Body() {
       <P>
         A fixed monthly fee with a bundle of included minutes or calls and an
         overage rate beyond it. This is how most AI answering services price -{" "}
-        <Strong>roughly $20 to $300 a month</Strong> depending on volume - and
+        <Strong>roughly $20 to $300 a month</Strong>{" "}depending on volume - and
         some live services offer tiered versions. It&apos;s the most
         predictable model; the number to scrutinize is the overage rate,
         because that&apos;s what you pay in your busy season.
@@ -466,13 +628,13 @@ export default function Body() {
         rows={[
           [
             "Per-minute (live)",
-            "$1.20-$5/min on bundles; PAYG $44-$49 base + $1.35-$2.99/min",
+            "$1.22 to $5.10/min on bundles; pay as you go $44 to $49 base plus $1.35 to $2.99/min",
             "Very low, short calls",
             "Any real volume; long or complex calls",
           ],
           [
             "Per-call",
-            "AI ~$1.90-$3/call; human ~$8.50-$11.50/call",
+            "AI about $1.55 to $3/call; human about $7 to $11.50/call",
             "Long calls that would rack up minutes",
             "Many short calls; per-call add-ons",
           ],
@@ -500,32 +662,32 @@ export default function Body() {
       </P>
       <UL>
         <LI>
-          <Strong>Setup and onboarding fees.</Strong> A one-time charge for
+          <Strong>Setup and onboarding fees.</Strong>{" "}A one-time charge for
           scripting and account setup. AMBS publishes{" "}
           <Strong>$85</Strong>; Nexa&apos;s terms mention one without an
-          amount; Specialty, Abby Connect, Smith.ai and Ruby say they charge
-          none. Ask, and get the answer in writing.
+          amount; Specialty, Abby Connect, Smith.ai, Moneypenny and Ruby say
+          they charge none. Ask, and get the answer in writing.
         </LI>
         <LI>
-          <Strong>Overage rates.</Strong> The per-minute price after your
+          <Strong>Overage rates.</Strong>{" "}The per-minute price after your
           bundle runs out - frequently higher than the in-bundle rate. A cheap
           base plan with a brutal overage is priced to be exceeded.
         </LI>
         <LI>
-          <Strong>Holiday and after-hours premiums.</Strong> Nexa&apos;s terms
-          include a fee on eight named holidays; Specialty, AMBS and Ruby state
-          they charge none. These surcharges land precisely when you need
+          <Strong>Holiday and after-hours premiums.</Strong>{" "}Nexa&apos;s terms
+          include a fee on eight named holidays; Specialty, AMBS, PATLive,
+          Moneypenny and Ruby state they charge none. These surcharges land precisely when you need
           coverage most. AI services generally bill midnight the same as noon;
           confirm it anyway.
         </LI>
         <LI>
-          <Strong>Per-transfer and call-patching fees.</Strong> A charge for
+          <Strong>Per-transfer and call-patching fees.</Strong>{" "}A charge for
           connecting a caller through to you or your cell and keeping the line
           up: $0.06 a minute at AMBS, $0.10 at Specialty. Small per minute, but
           transfer-heavy businesses pay it on every live handoff.
         </LI>
         <LI>
-          <Strong>Billing increments and wrap-up time.</Strong> Rounding every
+          <Strong>Billing increments and wrap-up time.</Strong>{" "}Rounding every
           call up to the next 30 or 60 seconds turns a 65-second call into 90
           or 120 billable seconds, and some terms add after-call work first:
           Moneypenny&apos;s own example bills a 62-second call with 8 seconds
@@ -533,8 +695,9 @@ export default function Body() {
           you&apos;re getting.
         </LI>
         <LI>
-          <Strong>Billable junk.</Strong> Spam, robocalls, and wrong numbers
-          can all count as answered calls on per-call and per-minute plans.
+          <Strong>Billable junk.</Strong>{" "}Spam, robocalls, and wrong numbers
+          can all count as answered calls. Moneypenny says they use up live
+          minutes; Goodcall says they never count.
         </LI>
       </UL>
       <Callout>
@@ -559,7 +722,7 @@ export default function Body() {
         scale.
       </P>
       <Table
-        caption="Monthly cost by call volume from published plans (3-minute average call, checked October 2026)"
+        caption="Monthly cost by call volume from published plans (3-minute average call, checked January 2, 2027)"
         head={[
           "Monthly volume",
           "Live per-minute services",
@@ -569,34 +732,44 @@ export default function Body() {
         rows={[
           [
             "50 calls (~150 min)",
-            "~$215-$720",
-            "~$50-$150",
-            "~$1-$3",
+            "About $201 to $740",
+            "About $49 to $125",
+            "About $1 to $2.50",
           ],
           [
             "200 calls (~600 min)",
-            "~$720-$1,725+",
-            "~$110-$420",
-            "~$0.50-$2.10",
+            "About $749 to $1,656+",
+            "About $105 to $422",
+            "About $0.50 to $2.10",
           ],
           [
             "500 calls (~1,500 min)",
-            "~$1,800-$4,100+",
-            "~$160-$1,000",
-            "~$0.30-$2.00",
+            "About $1,844 to $4,140+",
+            "About $129 to $1,000",
+            "About $0.25 to $2",
           ],
         ]}
       />
       <P>
-        A plus sign means at least one service (Ruby) publishes no plan or
-        overage rate at that volume. The wide AI ranges are real too: per-call
+        Source: our math from the rate cards above, for services billed by the
+        minute on the live side. A plus sign means one service (Ruby) publishes no plan or
+        overage rate at that volume.
+      </P>
+      <P>
+        The wide AI ranges are real too: per-call
         and per-minute AI plans from live-answering companies scale more like
         the live side than flat minute bundles do. The divergence is
         structural, not a promotion. A live service pays a
         human for every minute, so its costs scale linearly with your calls
-        and spike at nights and holidays when labor costs more. Software
+        and spike at nights and holidays when labor costs more.
+      </P>
+      <P>
+        Software
         answers the 500th call at nearly the same marginal cost as the first,
-        in parallel, at 2&nbsp;a.m. That&apos;s also why live services still
+        in parallel, at 2&nbsp;a.m.
+      </P>
+      <P>
+        That&apos;s also why live services still
         win specific jobs - genuinely complex, high-empathy calls - and why
         the honest comparison depends on your call mix. We&apos;ve unpacked
         the AI side of these numbers, model by model, in our{" "}
@@ -609,33 +782,33 @@ export default function Body() {
       <H2 id="cost-drivers">What drives answering service cost up</H2>
       <UL>
         <LI>
-          <Strong>Call volume.</Strong> The dominant factor in every model.
+          <Strong>Call volume.</Strong>{" "}The dominant factor in every model.
           Estimate yours from phone logs before you shop, because every quote
           is meaningless without it.
         </LI>
         <LI>
-          <Strong>Call length and complexity.</Strong> Message-taking is the
+          <Strong>Call length and complexity.</Strong>{" "}Message-taking is the
           cheapest tier. Scripted intake, appointment scheduling, and order
           processing take more minutes per call and often a higher rate.
         </LI>
         <LI>
-          <Strong>Hours of coverage.</Strong> 24/7 live coverage costs
+          <Strong>Hours of coverage.</Strong>{" "}24/7 live coverage costs
           meaningfully more than business hours; for AI it&apos;s typically
           the same flat fee, which is much of the appeal.
         </LI>
         <LI>
-          <Strong>Industry requirements.</Strong> Medical answering (HIPAA,
+          <Strong>Industry requirements.</Strong>{" "}Medical answering (HIPAA,
           on-call escalation) and legal intake command premium rates over
           general message-taking.
         </LI>
         <LI>
-          <Strong>Bilingual answering.</Strong> Spanish-English live coverage
+          <Strong>Bilingual answering.</Strong>{" "}Spanish-English live coverage
           often carries a surcharge; with AI it&apos;s usually included, and
           paying per-language for the same call is a pricing choice, not a
           necessity.
         </LI>
         <LI>
-          <Strong>Integrations and delivery.</Strong> Calendar booking, CRM
+          <Strong>Integrations and delivery.</Strong>{" "}Calendar booking, CRM
           logging, and SMS delivery of messages can be included or billed as
           add-ons that quietly double a cheap base plan.
         </LI>
@@ -682,16 +855,16 @@ export default function Body() {
       </P>
       <OL>
         <LI>
-          <Strong>What answering costs you in wages today.</Strong> Per the{" "}
+          <Strong>What answering costs you in wages today.</Strong>{" "}Per the{" "}
           <Ext href="https://www.bls.gov/oes/current/oes434171.htm">
             Bureau of Labor Statistics
           </Ext>
-          , the mean receptionist wage is around $18-$19 an hour - roughly
-          $37,000 a year before benefits. Even a part-time human dedicated to
+          , the mean receptionist wage was $18.97 an hour in May 2025, or
+          $39,460 a year before benefits. Even a part-time human dedicated to
           phones costs more per month than any plan in this guide.
         </LI>
         <LI>
-          <Strong>What a missed call costs you in revenue.</Strong> Count
+          <Strong>What a missed call costs you in revenue.</Strong>{" "}Count
           missed and after-hours calls from last month&apos;s phone log. Apply
           a conservative conversion rate - even 10-20% is realistic for
           ready-to-buy callers, and{" "}
@@ -711,7 +884,10 @@ export default function Body() {
         <Internal href="/blog/cost-of-a-missed-call">
           the cost of a missed call
         </Internal>
-        . And run it honestly in reverse: if you already answer virtually
+        .
+      </P>
+      <P>
+        And run it honestly in reverse: if you already answer virtually
         every call, the recovered revenue is small and you likely
         shouldn&apos;t buy anything.
       </P>
@@ -726,24 +902,24 @@ export default function Body() {
       </P>
       <UL>
         <LI>
-          <Strong>A tiny bundle priced to be exceeded.</Strong> A $39 live
+          <Strong>A tiny bundle priced to be exceeded.</Strong>{" "}A $39 live
           plan with 30 included minutes isn&apos;t a $39 plan for anyone with
           real call volume; it&apos;s an overage plan with a teaser rate.
         </LI>
         <LI>
-          <Strong>Rates that assume perfect calls.</Strong> Bargain per-call
+          <Strong>Rates that assume perfect calls.</Strong>{" "}Bargain per-call
           pricing that bills spam, rounds up aggressively, and charges for
           every transfer often invoices higher than the &quot;expensive&quot;
           quote.
         </LI>
         <LI>
-          <Strong>Quality that costs you the caller.</Strong> An operator
+          <Strong>Quality that costs you the caller.</Strong>{" "}An operator
           reading a script badly, or a clunky bot that traps callers in menus,
           converts worse than no service. The cheapest option that loses the
           job is the most expensive option on the list.
         </LI>
         <LI>
-          <Strong>No way out.</Strong> Deep discounts tied to annual contracts
+          <Strong>No way out.</Strong>{" "}Deep discounts tied to annual contracts
           mean a bad pick costs you a year instead of a month. Prefer
           month-to-month until the service has earned the commitment.
         </LI>
@@ -752,7 +928,10 @@ export default function Body() {
         The test isn&apos;t the price - it&apos;s whether the service actually
         books the caller. A $30-$50 AI plan that answers instantly, 24/7, and
         schedules the appointment is genuinely cheap. A $150 plan that takes a
-        message a human then has to chase is expensive at any price. For how
+        message a human then has to chase is expensive at any price.
+      </P>
+      <P>
+        For how
         this plays out at small-business scale specifically - which calls to
         hand off first and what to keep - see our guide to{" "}
         <Internal href="/blog/answering-service-for-small-business">
